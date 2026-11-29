@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28T11:30:15.807426+00:00",
+  "updated_at": "2026-11-29T11:42:08.451295+00:00",
   "items": [
     {
       "name": "PUN Index GME",
-      "value": 287.64,
+      "value": 220.64,
       "unit": "€/MWh",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "source": "GME via Energy Index",
       "ytd_start": null,
       "ytd_start_date": null,
@@ -25,7 +25,7 @@
     },
     {
       "name": "Zucchero",
-      "value": 18.77,
+      "value": 18.81,
       "unit": "USD/lb",
       "date": "2026-11-27",
       "source": "Yahoo Finance",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Caffè",
-      "value": 275.55,
+      "value": 265.65,
       "unit": "USD/lb",
       "date": "2026-11-25",
       "source": "Yahoo Finance",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Cacao",
-      "value": 5499.0,
+      "value": 5191.0,
       "unit": "USD/t",
       "date": "2026-11-23",
       "source": "Yahoo Finance",

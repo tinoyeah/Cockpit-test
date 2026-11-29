@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-28T11:30:23.194Z",
-  "headline": "Energia e alcune materie prime agricole segnalano pressione, ma il quadro dei costi resta disomogeneo",
-  "intro": "La lettura dei dati disponibili è dominata da segnali di costo divergenti: gas, grano e zucchero sono nettamente sopra i livelli di inizio anno, mentre caffè e cacao risultano più bassi. Le notizie raccolte non documentano sviluppi diretti su aziende food/FMCG o consumi; le implicazioni per il settore vanno quindi lette come esposizioni da verificare, non come effetti già osservati.",
+  "updated_at": "2026-11-29T11:42:18Z",
+  "headline": "Energia ancora sotto pressione, mentre i costi delle materie prime si muovono in direzioni diverse",
+  "intro": "Il segnale più rilevante per un gruppo food/FMCG è il livello del gas europeo, molto superiore ai riferimenti di inizio anno, insieme a un prezzo elettrico italiano elevato nell’ultima rilevazione. Le materie prime alimentari mostrano invece andamenti divergenti: il quadro suggerisce pressioni selettive sui costi, non un rincaro uniforme degli input.",
   "sections": [
     {
-      "title": "Una pressione energetica e agricola non uniforme",
+      "title": "L’energia concentra il rischio operativo",
       "items": [
         {
           "title": "",
-          "text": "Il segnale più marcato è il gas TTF a 88,451 €/MWh, rispetto a 29,004 a inizio anno: il dato suggerisce un’esposizione potenzialmente più onerosa per le attività ad alta intensità energetica, ma non permette da solo di stimare l’impatto sui costi aziendali. Il PUN italiano è pari a 287,64 €/MWh al 27 novembre; mancando un confronto storico nel dataset, è un’indicazione puntuale e non consente di quantificare una variazione.\n\nAnche gli input agricoli si muovono in direzioni diverse: grano e zucchero sono rispettivamente circa il 17% e il 29% sopra i valori di inizio anno, mentre caffè e cacao sono circa il 23% e il 6% sotto. Per un gruppo FMCG questo quadro può tradursi in pressioni selettive su alcune categorie e possibili attenuazioni su altre; l’effetto netto dipenderà da mix, coperture, contratti, tempi di trasferimento e valute, elementi non presenti nei dati.",
+          "text": "Il future Dutch TTF è a 88,451 €/MWh (20 novembre), contro 29,004 €/MWh a inizio anno: circa tre volte il valore di riferimento del 2 gennaio. Il PUN Index GME è a 220,64 €/MWh il 28 novembre, ma nei dati non c’è un valore storico comparabile. Sono segnali di un costo energetico potenzialmente significativo per produzione, refrigerazione e logistica; l’effetto effettivo sui margini dipende però da contratti, coperture e consumi del gruppo, informazioni qui non disponibili.\n\nPer il controllo di gestione, il dato invita a verificare l’esposizione per paese e stabilimento e a distinguere l’impatto già assorbito dai contratti da quello che potrebbe riflettersi sui costi futuri. Non consente, da solo, di concludere che vi siano già aumenti di prezzo o pressioni sulla domanda.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Proteggere margini e flessibilità commerciale",
+      "title": "Materie prime divergenti, senza un segnale chiaro sulla domanda",
       "items": [
         {
           "title": "",
-          "text": "La combinazione non sostiene una conclusione generale di rincaro uniforme, né prova che i movimenti delle quotazioni si siano già trasferiti ai costi o ai prezzi al consumo. Suggerisce invece di leggere la marginalità per categoria e mercato: verificare l’esposizione effettiva a energia, grano e zucchero, confrontandola con le quotazioni più favorevoli di caffè e cacao e con i rispettivi tempi di acquisto. In assenza di dati su prezzi retail, promozioni e domanda, non è possibile dedurre cambiamenti nei consumi o nella capacità di trasferire i costi.\n\nLe due notizie disponibili riguardano una gara aeroportuale e l’equilibrio dei bilanci regionali con risorse sanitarie giudicate insufficienti; non forniscono evidenze sufficienti per collegarle alla domanda food/FMCG o alle dinamiche di costo osservate. La priorità manageriale è quindi mantenere prudenza nelle decisioni di prezzo e approvvigionamento, basandole sull’esposizione interna e non su un nesso causale che questi dati non dimostrano.",
+          "text": "Il quadro degli input è selettivo: rispetto a inizio anno, zucchero e grano risultano più alti (rispettivamente circa +29% e +17%), mentre caffè e cacao sono più bassi (circa -26% e -12%). Questi confronti, su quotazioni in date e valute diverse, non misurano il costo effettivo di acquisto né l’impatto sul conto economico; indicano piuttosto che l’esposizione può variare sensibilmente secondo il mix di prodotto. Anche rame e alluminio sono leggermente sotto i rispettivi valori di inizio anno.\n\nLe notizie disponibili non offrono segnali diretti su consumi, prezzi retail, promozioni o private label: riguardano un contesto aeroportuale e i bilanci regionali, senza evidenze che permettano di collegarli alla domanda FMCG. La lettura manageriale resta quindi soprattutto di costo e di monitoraggio, non di previsione commerciale: sarà importante osservare se la tensione energetica persiste e se i movimenti delle singole materie prime si trasferiscono agli acquisti.",
           "market": "",
           "link": ""
         }
@@ -27,8 +27,7 @@
     }
   ],
   "watchlist": [
-    "Evoluzione del TTF e del PUN, distinguendo il livello puntuale del PUN dalla variazione annua documentata per il gas.",
-    "Quotazioni di grano e zucchero e loro confronto con i prezzi effettivi di acquisto e le coperture aziendali.",
-    "Persistenza dei cali di caffè e cacao e relativo impatto sui costi, tenendo conto dei tempi di approvvigionamento."
+    "Evoluzione del TTF e del PUN nelle prossime rilevazioni, distinguendo il prezzo di mercato dall’esposizione effettiva dei contratti energetici.",
+    "Andamento di grano e zucchero rispetto a caffè e cacao, con attenzione al mix di acquisti e alle date delle quotazioni."
   ]
 }
