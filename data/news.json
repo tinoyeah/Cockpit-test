@@ -1,35 +1,20 @@
 {
-  "updated_at": "2026-11-29T11:42:01.469777+00:00",
+  "updated_at": "2026-11-30T13:13:20.094074+00:00",
   "items": [
     {
-      "title": "*** Aeroporto Catania: Mangoni (Mundys), sulla gara 'siamo fiduciosi' - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSmZFWnNEaUFSSW5fT0xFRlVBaUpGX3lESjJGSzJ6dzdmb2ZTdzJEVHNTSkQ4V2NuTmo3NWZqbTZiZ2lDRVJIc2RuYktXamtCSVdod0hYYjFhbXpjN1J5YUZ5Mzc4QXNyVWZzMDlFWG1za282?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 18:45:29 GMT",
-      "category": "vertici_societari",
+      "title": "Il prezzo del gas apre in rialzo a 85,64 euro al megawattora - ANSA",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVhHNkpLal9vWnJEaE9lZk9BVGk1MVNxOVI1NTRQbkxidk1WU0I4bnpWU3FDcng4TU1aYkZodzRoMVFzLVBNQlRmMFhqNXpnV1gxRXdhMEFkSy1uekZyc1U1ZHo5MGN6UElpdWdwQzV2XzRPcmZBZWZsaExnZEJNd3FLbWgyVVB6eExvOGMwMzNxOTlOVlY5UVpXb1FhTklyNWVlZWUtSjFwcDhwX3VRY0JsU1JxbFd0cWFlTFJjNE1RR0NrWWhja1FQbHNwb3pDcmp3N2tjQlllSjZadlNZM2pkRkVfUFdo?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:19:00 GMT",
+      "category": "energia_logistica",
       "market": "Globale",
       "branch": "",
-      "source": "Il Sole 24 ORE",
-      "source_domain": "ilsole24ore.com",
-      "source_type": "stampa_economica",
-      "source_reliability": 5,
-      "source_anticipation": 3,
+      "source": "ANSA",
+      "source_domain": "ansa.it",
+      "source_type": "agenzia_stampa",
+      "source_reliability": 4,
+      "source_anticipation": null,
       "relevance": "media",
-      "relevance_score": 4
-    },
-    {
-      "title": "Regioni: Corte Conti, tiene equilibrio bilancio, risorse Ssn non sufficienti - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yREpoVE51VkFveURYZm1lU0JxM0hwNlg5UWt1eHZaRjFCRHhScHNTeDVzSW10dkxTOWhpSThEdlJwZ3REcDU4N2VjVDBpWEtJbWZqNjVtMDVNdGNHd01PS3pMRThYWVhwOG15d0RR?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 09:16:37 GMT",
-      "category": "vertici_societari",
-      "market": "Globale",
-      "branch": "",
-      "source": "Il Sole 24 ORE",
-      "source_domain": "ilsole24ore.com",
-      "source_type": "stampa_economica",
-      "source_reliability": 5,
-      "source_anticipation": 3,
-      "relevance": "media",
-      "relevance_score": 4
+      "relevance_score": 5
     }
   ]
 }
