@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-30T13:13:33.429Z",
-  "headline": "Energia e alcune materie prime restano sotto pressione, mentre il costo degli input si muove in direzioni diverse",
-  "intro": "Il segnale più rilevante della giornata è il livello elevato dei costi energetici, affiancato da rincari annuali di zucchero e grano. Il quadro delle materie prime, tuttavia, non è uniforme: caffè e cacao risultano sotto i livelli di inizio anno. Per un gruppo food/FMCG, questo richiede una lettura selettiva dei costi, non un’assunzione di inflazione generalizzata.",
+  "updated_at": "2026-12-01T20:43:19Z",
+  "headline": "Il quadro dei costi è disomogeneo: energia e alcune materie prime richiedono attenzione, mentre altre quotazioni arretrano.",
+  "intro": "La giornata non restituisce un segnale uniforme sui costi per il food/FMCG: le quotazioni disponibili si muovono in direzioni diverse e i dati energetici hanno date di rilevazione non omogenee. Per il management, il punto è valutare l’esposizione per categoria e contratto, evitando di leggere un singolo indicatore come misura della pressione complessiva sui margini.",
   "sections": [
     {
-      "title": "L’energia mantiene alta l’esposizione ai costi",
+      "title": "Una pressione sui costi selettiva, non generalizzata",
       "items": [
         {
           "title": "",
-          "text": "Il gas apre a 85,64 €/MWh secondo la notizia disponibile; il mercato riporta inoltre un PUN Index GME di 241,52 €/MWh al 30 novembre. Il future Dutch TTF è indicato a 88,451 €/MWh al 20 novembre, contro 29,004 a inizio anno. Date e indicatori non sono perfettamente sovrapponibili, ma insieme segnalano un contesto energetico elevato.\n\nPer un gruppo internazionale con attività produttive e logistiche, energia e gas possono incidere sui costi operativi; i dati, però, non quantificano l’esposizione del gruppo né l’effetto sui singoli mercati. L’implicazione manageriale è verificare coperture, tempistiche di acquisto e possibilità di recupero dei costi nei prezzi, evitando di assumere che il movimento si trasferisca allo stesso modo su tutte le attività.",
-          "market": "Globale",
+          "text": "Il future TTF è a 88,451 €/MWh al 20 novembre, contro 29,004 €/MWh a inizio anno: il confronto segnala un aumento marcato, ma non rappresenta una quotazione aggiornata al 1° dicembre. Il PUN è a 244,39 €/MWh il 1° dicembre; non essendoci nel file un valore di confronto, va letto come dato puntuale e non come prova di un aumento giornaliero o di una tendenza.\n\nAnche tra le materie prime il quadro è divergente: zucchero e grano sono rispettivamente circa il 25% e il 17% sopra i valori di inizio anno, mentre caffè e cacao sono circa il 26% e l’11% sotto. Questi andamenti suggeriscono esposizioni differenti per portafoglio e ricetta; non consentono, da soli, di dedurre l’impatto sui costi effettivi, che dipende anche da coperture, tempi di acquisto e condizioni contrattuali. Per il CFO, la conseguenza è presidiare il margine per categoria, senza assumere né un’inflazione uniforme degli input né un sollievo generalizzato.",
+          "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Un paniere di input divergente richiede priorità mirate",
+      "title": "La visibilità logistica conta, ma non equivale a un calo dei costi",
       "items": [
         {
           "title": "",
-          "text": "Rispetto all’inizio dell’anno, zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; anche rame e alluminio risultano inferiori ai rispettivi valori iniziali. Non emerge quindi una pressione uniforme su tutte le materie prime. I dati non includono informazioni su volumi acquistati, contratti o mix di prodotto e non consentono di dedurre un impatto netto sui margini.\n\nPer il controllo di gestione, il quadro suggerisce di distinguere l’esposizione per categoria e mercato, separando gli input in aumento da quelli che offrono un possibile sollievo. In assenza di notizie su domanda, promozioni o comportamento del retail, non è possibile concludere se i rincari siano trasferibili ai prezzi o se stiano già modificando i consumi.",
-          "market": "Globale",
+          "text": "L’acquisizione di Searoutes da parte di Breakthrough, descritta come un modo per ampliare Marine Fuel Recovery e aumentare la trasparenza sui costi del trasporto marittimo, mette in evidenza il valore gestionale della misurazione dei costi logistici. Il dato documenta un’iniziativa aziendale, non un andamento dei noli o una riduzione dei costi per il settore.\n\nPer un gruppo internazionale, una maggiore trasparenza può essere rilevante per leggere meglio le componenti di trasporto e carburante nelle diverse tratte; l’effetto economico, però, non è quantificabile con le informazioni disponibili. Nel breve periodo conviene quindi affiancare al monitoraggio delle commodity la verifica dell’esposizione logistica effettiva, evitando di anticipare conclusioni su margini o prezzi al consumo.",
+          "market": "",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Evoluzione di gas e prezzi elettrici, tenendo conto delle diverse date e misure riportate.",
-    "Andamento di grano e zucchero rispetto ai ribassi di caffè e cacao e alla loro incidenza sul costo effettivo degli acquisti."
+    "Aggiornamento e confronto delle quotazioni energetiche: il TTF disponibile è del 20 novembre e il PUN del 1° dicembre non ha un riferimento comparabile nel file.",
+    "Evoluzione di grano e zucchero, in rialzo da inizio anno, e verifica della loro incidenza sui costi di acquisto effettivi."
   ]
 }
