@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T20:43:19Z",
-  "headline": "Il quadro dei costi è disomogeneo: energia e alcune materie prime richiedono attenzione, mentre altre quotazioni arretrano.",
-  "intro": "La giornata non restituisce un segnale uniforme sui costi per il food/FMCG: le quotazioni disponibili si muovono in direzioni diverse e i dati energetici hanno date di rilevazione non omogenee. Per il management, il punto è valutare l’esposizione per categoria e contratto, evitando di leggere un singolo indicatore come misura della pressione complessiva sui margini.",
+  "updated_at": "2026-12-03T01:53:38.561Z",
+  "headline": "Costi di input disomogenei: energia e alcune commodity in aumento, altre in arretramento",
+  "intro": "Il quadro dei prezzi non segnala una pressione uniforme: energia, grano e zucchero mostrano livelli superiori ai riferimenti di inizio anno, mentre caffè e cacao sono più bassi. Per un gruppo food/FMCG, questa divergenza rende più importante leggere l’esposizione per categoria e mercato che affidarsi a una sola direzione dei costi.",
   "sections": [
     {
-      "title": "Una pressione sui costi selettiva, non generalizzata",
+      "title": "Una pressione selettiva sui costi, non un rincaro generalizzato",
       "items": [
         {
           "title": "",
-          "text": "Il future TTF è a 88,451 €/MWh al 20 novembre, contro 29,004 €/MWh a inizio anno: il confronto segnala un aumento marcato, ma non rappresenta una quotazione aggiornata al 1° dicembre. Il PUN è a 244,39 €/MWh il 1° dicembre; non essendoci nel file un valore di confronto, va letto come dato puntuale e non come prova di un aumento giornaliero o di una tendenza.\n\nAnche tra le materie prime il quadro è divergente: zucchero e grano sono rispettivamente circa il 25% e il 17% sopra i valori di inizio anno, mentre caffè e cacao sono circa il 26% e l’11% sotto. Questi andamenti suggeriscono esposizioni differenti per portafoglio e ricetta; non consentono, da soli, di dedurre l’impatto sui costi effettivi, che dipende anche da coperture, tempi di acquisto e condizioni contrattuali. Per il CFO, la conseguenza è presidiare il margine per categoria, senza assumere né un’inflazione uniforme degli input né un sollievo generalizzato.",
+          "text": "Tra le quotazioni con confronto disponibile, il gas TTF è a 88,451 €/MWh (20 novembre), rispetto a 29,004 €/MWh a inizio anno; il grano è a 595 USD/bu (3 dicembre), contro 506,5 a inizio anno, e lo zucchero a 18,13 USD/lb (2 dicembre), contro 14,6. Al contrario, caffè e cacao risultano rispettivamente circa il 25% e il 7% sotto i valori di inizio anno. Sono confronti tra rilevazioni a date diverse, non variazioni giornaliere; per il PUN è disponibile il valore di 261,15 €/MWh al 2 dicembre, ma non un riferimento storico nel file.\n\nIl quadro indica quindi un profilo divergente dei costi di input. L’interpretazione manageriale è che l’impatto sui margini potrebbe differire sensibilmente tra portafogli e mercati: gli aumenti di alcune materie prime e dell’energia possono richiedere attenzione a coperture, contratti e capacità di trasferire i costi, mentre le flessioni di altre quotazioni non garantiscono un sollievo uniforme. I dati non descrivono domanda, prezzi al consumo o promozioni, perciò non consentono di concludere se il mercato possa assorbire eventuali adeguamenti.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "La visibilità logistica conta, ma non equivale a un calo dei costi",
+      "title": "La visibilità logistica diventa parte della gestione del rischio",
       "items": [
         {
           "title": "",
-          "text": "L’acquisizione di Searoutes da parte di Breakthrough, descritta come un modo per ampliare Marine Fuel Recovery e aumentare la trasparenza sui costi del trasporto marittimo, mette in evidenza il valore gestionale della misurazione dei costi logistici. Il dato documenta un’iniziativa aziendale, non un andamento dei noli o una riduzione dei costi per il settore.\n\nPer un gruppo internazionale, una maggiore trasparenza può essere rilevante per leggere meglio le componenti di trasporto e carburante nelle diverse tratte; l’effetto economico, però, non è quantificabile con le informazioni disponibili. Nel breve periodo conviene quindi affiancare al monitoraggio delle commodity la verifica dell’esposizione logistica effettiva, evitando di anticipare conclusioni su margini o prezzi al consumo.",
+          "text": "La notizia sull’acquisizione di Searoutes da parte di Breakthrough, con l’obiettivo dichiarato di ampliare Marine Fuel Recovery e aumentare la trasparenza sui costi del trasporto marittimo, segnala un’attenzione crescente alla misurazione di questa componente. Non dimostra che i noli stiano aumentando né che l’operazione ridurrà i costi; indica però che strumenti di visibilità e recupero dei costi sono al centro di iniziative nel settore.\n\nPer un gruppo internazionale, l’implicazione è operativa: leggere insieme commodity, energia e trasporto può aiutare a individuare dove si concentra l’esposizione e a valutare le condizioni di acquisto e spedizione. Sarà importante monitorare l’evoluzione delle quotazioni energetiche e agricole e verificare se le iniziative di trasparenza logistica si traducano in dati utili per le decisioni. Nel materiale disponibile non emergono segnali sufficienti su cambi, retail o consumi per integrarli nella valutazione.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,8 @@
     }
   ],
   "watchlist": [
-    "Aggiornamento e confronto delle quotazioni energetiche: il TTF disponibile è del 20 novembre e il PUN del 1° dicembre non ha un riferimento comparabile nel file.",
-    "Evoluzione di grano e zucchero, in rialzo da inizio anno, e verifica della loro incidenza sui costi di acquisto effettivi."
+    "Evoluzione di gas TTF e PUN: il TTF disponibile è aggiornato al 20 novembre e il PUN non ha un confronto storico nel file.",
+    "Grano e zucchero rispetto ai livelli di inizio anno, insieme a caffè e cacao, per valutare l’esposizione differenziata dei costi di prodotto.",
+    "Sviluppi della trasparenza sui costi del trasporto marittimo e disponibilità di dati comparabili sui noli."
   ]
 }
