@@ -1,34 +1,30 @@
 {
-  "updated_at": "2026-12-03T01:53:38.561Z",
-  "headline": "Costi di input disomogenei: energia e alcune commodity in aumento, altre in arretramento",
-  "intro": "Il quadro dei prezzi non segnala una pressione uniforme: energia, grano e zucchero mostrano livelli superiori ai riferimenti di inizio anno, mentre caffè e cacao sono più bassi. Per un gruppo food/FMCG, questa divergenza rende più importante leggere l’esposizione per categoria e mercato che affidarsi a una sola direzione dei costi.",
+  "updated_at": "2026-12-04T04:02:15.735Z",
+  "headline": "Costi di input divergenti: pressione su energia e alcune commodity, sollievo parziale su altre",
+  "intro": "La giornata restituisce un quadro di costi disomogeneo, più che un’inflazione uniforme: gas, grano e zucchero sono sopra i riferimenti di inizio anno, mentre caffè e cacao sono sotto. Per un gruppo food/FMCG internazionale, la priorità è tradurre questa dispersione nelle esposizioni specifiche di prodotto e mercato, senza presumere che i ribassi compensino automaticamente i rincari.",
   "sections": [
     {
-      "title": "Una pressione selettiva sui costi, non un rincaro generalizzato",
+      "title": "La gestione dei margini richiede una lettura selettiva degli input",
       "items": [
         {
           "title": "",
-          "text": "Tra le quotazioni con confronto disponibile, il gas TTF è a 88,451 €/MWh (20 novembre), rispetto a 29,004 €/MWh a inizio anno; il grano è a 595 USD/bu (3 dicembre), contro 506,5 a inizio anno, e lo zucchero a 18,13 USD/lb (2 dicembre), contro 14,6. Al contrario, caffè e cacao risultano rispettivamente circa il 25% e il 7% sotto i valori di inizio anno. Sono confronti tra rilevazioni a date diverse, non variazioni giornaliere; per il PUN è disponibile il valore di 261,15 €/MWh al 2 dicembre, ma non un riferimento storico nel file.\n\nIl quadro indica quindi un profilo divergente dei costi di input. L’interpretazione manageriale è che l’impatto sui margini potrebbe differire sensibilmente tra portafogli e mercati: gli aumenti di alcune materie prime e dell’energia possono richiedere attenzione a coperture, contratti e capacità di trasferire i costi, mentre le flessioni di altre quotazioni non garantiscono un sollievo uniforme. I dati non descrivono domanda, prezzi al consumo o promozioni, perciò non consentono di concludere se il mercato possa assorbire eventuali adeguamenti.",
-          "market": "",
-          "link": ""
+          "text": "Tra le quotazioni con confronto disponibile, il TTF è a 88,451 €/MWh (20 novembre), rispetto a 29,004 a inizio anno; grano e zucchero sono rispettivamente a 589,75 USD/bu e 18,15 USD/lb, contro 506,5 e 14,6 a inizio anno. Caffè e cacao, al contrario, risultano sotto i livelli di inizio anno: 270,6 USD/lb contro 357,3 e 5.349 USD/t contro 5.871. Il PUN è a 319,89 €/MWh al 3 dicembre, ma il file non fornisce un riferimento storico per valutarne la variazione. Le date non sono tutte allineate: in particolare, il dato TTF è meno recente degli altri.\n\nIl quadro suggerisce pressioni diverse lungo il portafoglio, con possibili effetti non omogenei su costo del venduto e margini. È quindi più utile verificare coperture, contratti e capacità di trasferire i costi per singola categoria, anziché assumere una tendenza comune o un sollievo generalizzato dai ribassi di alcune commodity. I dati non includono prezzi al consumo, promozioni o volumi: non permettono di stimare la reazione della domanda o la possibilità di recuperare gli aumenti a scaffale."
         }
       ]
     },
     {
-      "title": "La visibilità logistica diventa parte della gestione del rischio",
+      "title": "La crescita di categoria resta un segnale strategico, non una prova di domanda",
       "items": [
         {
           "title": "",
-          "text": "La notizia sull’acquisizione di Searoutes da parte di Breakthrough, con l’obiettivo dichiarato di ampliare Marine Fuel Recovery e aumentare la trasparenza sui costi del trasporto marittimo, segnala un’attenzione crescente alla misurazione di questa componente. Non dimostra che i noli stiano aumentando né che l’operazione ridurrà i costi; indica però che strumenti di visibilità e recupero dei costi sono al centro di iniziative nel settore.\n\nPer un gruppo internazionale, l’implicazione è operativa: leggere insieme commodity, energia e trasporto può aiutare a individuare dove si concentra l’esposizione e a valutare le condizioni di acquisto e spedizione. Sarà importante monitorare l’evoluzione delle quotazioni energetiche e agricole e verificare se le iniziative di trasparenza logistica si traducano in dati utili per le decisioni. Nel materiale disponibile non emergono segnali sufficienti su cambi, retail o consumi per integrarli nella valutazione.",
-          "market": "",
-          "link": ""
+          "text": "L’acquisizione di Foodlab da parte di Bolton, che secondo il titolo porta il gruppo nel salmone affumicato, descritto come un settore in crescita, è un segnale di estensione del portafoglio verso una categoria adiacente all’alimentare. Insieme alla dispersione dei costi, richiama l’importanza di valutare le scelte di portafoglio con attenzione sia alle opportunità di categoria sia all’esposizione agli input; la notizia, da sola, non fornisce elementi per concludere che la crescita sia sostenibile o che l’operazione produca sinergie.\n\nPer le decisioni manageriali sarà importante separare il potenziale commerciale indicato dalla notizia dai dati effettivi su domanda e redditività, non presenti nel materiale. Nel breve periodo, il quadro invita soprattutto a monitorare i costi per categoria e a verificare se i segnali di mercato si traducano in risultati di vendita e margine."
         }
       ]
     }
   ],
   "watchlist": [
-    "Evoluzione di gas TTF e PUN: il TTF disponibile è aggiornato al 20 novembre e il PUN non ha un confronto storico nel file.",
-    "Grano e zucchero rispetto ai livelli di inizio anno, insieme a caffè e cacao, per valutare l’esposizione differenziata dei costi di prodotto.",
-    "Sviluppi della trasparenza sui costi del trasporto marittimo e disponibilità di dati comparabili sui noli."
+    "Aggiornamento del TTF, fermo al 20 novembre nel file, e andamento del PUN, per valutare con riferimenti comparabili l’esposizione energetica.",
+    "Evoluzione di grano e zucchero insieme a caffè e cacao, distinguendo gli impatti sulle diverse categorie di prodotto.",
+    "Riscontri sulla domanda e sulla redditività del salmone affumicato: la notizia descrive un settore in crescita, ma non offre dati di vendita o margini."
   ]
 }
