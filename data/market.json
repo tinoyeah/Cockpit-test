@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T11:40:26.414935+00:00",
+  "updated_at": "2026-12-06T11:37:26.182585+00:00",
   "items": [
     {
       "name": "PUN Index GME",
-      "value": 312.52,
+      "value": 242.75,
       "unit": "€/MWh",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "GME via Energy Index",
       "ytd_start": null,
       "ytd_start_date": null,
