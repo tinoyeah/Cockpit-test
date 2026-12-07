@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:37:20.298824+00:00",
+  "updated_at": "2026-12-07T12:56:11.276480+00:00",
   "items": [
     {
       "title": "Il sangiorgese Alessandro Saba nuovo ceo di Fremantle Media Italy Group - ANSA",
@@ -62,21 +62,6 @@
       "relevance_score": 5
     },
     {
-      "title": "Il prezzo del gas scende in picchiata a 81,5 euro ad Amsterdam - ANSA",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa0FmR1BGZDNFcnE3SEpIdWlfbDI4V2g3ZmNGMTdwODVfQ001U25lVTF0bnd5QVZMeW51d2paRTNLczVPbFlZa2VzQlp3M2tINUlxSVljV2lHZEFWQ1RLUE1XMEJORDQ5a1gwczJvUk1mc0kwczliQ3VrazZZamFDS0ltTjR4TVNZbU1kcXlFdFlFb0wwcXJ3aVlxUi1IVk12TjN0NGdZdUFZVlZhSDdIcm1rdVNLSVFUWUlhYVVmOGVaWEZOUzFJbFg5eVZjdjc1NUloSXVXeWZmcC1ZYm92cm9hTlMwdXl0QVBJ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 17:15:00 GMT",
-      "category": "energia_logistica",
-      "market": "Globale",
-      "branch": "",
-      "source": "ANSA",
-      "source_domain": "ansa.it",
-      "source_type": "agenzia_stampa",
-      "source_reliability": 4,
-      "source_anticipation": null,
-      "relevance": "media",
-      "relevance_score": 5
-    },
-    {
       "title": "Lvmh, Damien Bertrand nuovo ceo di Louis Vuitton - ANSA",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObGg5VUxucHJmeE1fQkNnMDZWRmJ6NER2QXREYk1nQXlzbGx5YklMVmYyS0pQZzdCMUNEeWJGaTNDeTc0NDVhZ1Y4bGRTWGRuRUEzM1E0Q0laVXktT0pRdHJDVUg1amlwdXAtQmNYc0xpS21nWmh3ZWVmUzNnQ2lTQTA0TXM5OWxhZGZmNkVUcGhmTmZldEg0OEZPVVVpRjJfTHBEUkJfQnRPdWtRWDBiT0x5cXNPRGU3N25ZcTB6R0dEc1IxTGswSHpyS3dfZmIyY3hDUDJ2TWlad9IB3wFBVV95cUxPWklTUGlRSWl1SVY2VTJKNnQxNERTdWdrY2xLeXJqSm5JblhfdHdDRk9vbDlETEo3emlqZ0FOUkRLVkhWd2xEeUlmS0dqeG9BQk93S0lpQWJlUGdLNklrN2lmWkxPSDRTbHAyN3VDUXhWTEhQbkhSbDRIYjZXQWxLY01TaHB3M2EzQnl2MjUxOTB4Y250b3oxWmtudk5jLXZ0OHdDUWtzUkpzYnhDMWluQ2FqWS1TajJsa0V2cnAtejEyX0M2RU04ZmlGY0dGSl8tQ2FVSW40RGFSa0hkSFhB?oc=5",
       "pubDate": "Mon, 30 Nov 2026 18:01:00 GMT",
@@ -90,6 +75,36 @@
       "source_anticipation": null,
       "relevance": "media",
       "relevance_score": 5
+    },
+    {
+      "title": "Il prezzo del gas apre in rialzo a 80,92 euro al megawattora - ANSA",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUXJTOHNnTjdoZUhxbnVtRTE3dGYwYzg3T2QxNHhZU1NHZGZHS0l2R2FZa3JOSnk4endnS3Uxb3drdEROc3lrYVMxb09LWW5kLUtteUtmR082aEFDMVVmUVlsYXlBMWdzUUlnZ3JfenB4cFNFQWpmUnM0MUZmU29aZ2xXTTJKdEFBczZrYWcyS2QtUUpYTU9mU3hWSU1fM3BONUxHWldBSWVoTW9mNnNSM2JCOW9QVWNLbTBlVm9tNm50ZVl1MU80ejVpb3doUEdWRXNjLV90dzdWeWVwQ2t2OUtrN28wd2F3NEHSAe8BQVVfeXFMTmtHb2N2M3JHeHVuV0FrZmVKTU9HODNXNmVPZFBxdVFfaDlTaGtKSTVsZmNvS2xZT0JKSW1FSGpRZWVYRzBkTUFlc0R3eWFGWUFuOTZwa3YyRUhKSVEzeE5SU2d6T3ktQXc4dERMX0xmTlF5TDJLaEp5aGphamhMc3hWTFZmTnlaaEtsREpBMTBEXzhRM095d0NjUnhuNUl4MEZDeURlU3FjSlJsOW9aOElDVHZaaHh5UVd3YWdxZDJ3aEVLTElEeHhUQmFjZjQwaEtIS09XRzZZb2FDTURSVGZ3cVMtQUgtWHZrNG5HUUk?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 07:13:00 GMT",
+      "category": "energia_logistica",
+      "market": "Globale",
+      "branch": "",
+      "source": "ANSA",
+      "source_domain": "ansa.it",
+      "source_type": "agenzia_stampa",
+      "source_reliability": 4,
+      "source_anticipation": null,
+      "relevance": "media",
+      "relevance_score": 5
+    },
+    {
+      "title": "Italia-Germania: Merz, con Meloni remiamo in Ue nella stessa direzione - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1RVU0ZTlIOG5HTm4xeHh2VF9hN3ZEWmQxMkk0NFhHdjhGUFBkNlVUcnZyZDhWRkotOG40R09jZFdSa1BIeFFHa0l6RjYxUWZwUUFGcUlHVWswVV80UFE1RXBIMHRSYnFFb3pwVnVB?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:15:05 GMT",
+      "category": "vertici_societari",
+      "market": "Globale",
+      "branch": "",
+      "source": "Il Sole 24 ORE",
+      "source_domain": "ilsole24ore.com",
+      "source_type": "stampa_economica",
+      "source_reliability": 5,
+      "source_anticipation": 3,
+      "relevance": "media",
+      "relevance_score": 4
     }
   ]
 }
