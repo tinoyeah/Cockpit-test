@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07T12:56:26.154Z",
-  "headline": "Energia e materie prime restano un rischio per i margini, ma con pressioni diverse tra input",
-  "intro": "Il quadro di giornata è dominato dai costi, non da segnali di domanda o di retail: energia e commodity mostrano livelli e traiettorie non uniformi. Per un gruppo FMCG questo rende più utile una lettura selettiva per input e categoria che una conclusione generale sui prezzi o sui margini.",
+  "updated_at": "2026-12-08T14:05:59.331Z",
+  "headline": "Energia e alcune materie prime restano sotto pressione, mentre i prezzi agricoli si muovono in direzioni diverse",
+  "intro": "Il quadro di oggi non segnala una pressione uniforme sui costi: energia, grano e zucchero mostrano elementi di attenzione, mentre caffè e cacao sono sotto i livelli di inizio anno. Per un gruppo food/FMCG, la priorità è leggere l’esposizione per categoria e mercato, senza assumere che il movimento di una commodity descriva l’intero paniere.",
   "sections": [
     {
-      "title": "L’energia mantiene alta l’esposizione operativa",
+      "title": "Una pressione energetica da non sottovalutare, ma da leggere con cautela",
       "items": [
         {
           "title": "",
-          "text": "La notizia odierna riporta il gas in apertura a 80,92 €/MWh. Il dato disponibile sul Dutch TTF è 88,451 €/MWh, ma è riferito al 20 novembre; il PUN elettrico è invece a 252,72 €/MWh il 7 dicembre. Le date e i riferimenti non sono omogenei, quindi non dimostrano né un calo generalizzato né un andamento giornaliero comparabile. Il TTF resta comunque ben sopra il valore di inizio anno riportato nel file (29,004 €/MWh).\n\nPer un gruppo food/FMCG, il livello dell’energia può incidere sui costi industriali e operativi; i dati non quantificano però l’esposizione effettiva del gruppo né il trasferimento sui costi logistici. La priorità manageriale è verificare prezzi e contratti su basi allineate, evitando di assumere che un singolo segnale sul gas equivalga a sollievo sui margini.",
+          "text": "La notizia sul rialzo del gas, con la quotazione indicata intorno a 76 €/MWh, richiama la sensibilità dei costi energetici. I dati di mercato aggiungono un segnale di attenzione: il PUN Index GME è a 254,13 €/MWh l’8 dicembre, mentre il future Dutch TTF è a 88,451 €/MWh, ma riferito al 20 novembre. Sono indicatori diversi e con date non coincidenti; non è quindi corretto usarli come un’unica serie o come prova di un movimento giornaliero omogeneo.\n\nPer le attività food/FMCG, energia e materie prime possono incidere sui costi di produzione e di trasformazione, ma i file non quantificano l’impatto sui singoli gruppi né documentano effetti su prezzi al consumo, promozioni o domanda. La lettura manageriale è dunque di esposizione da monitorare, non di margine già compromesso: l’effetto dipenderà dai contratti di acquisto, dai tempi di copertura e dalla possibilità di trasferire i costi, elementi qui non disponibili.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Le commodity dividono le pressioni sui costi",
+      "title": "Il paniere delle commodity si diverge: serve una risposta selettiva",
       "items": [
         {
           "title": "",
-          "text": "Al 7 dicembre zucchero e grano sono sopra i valori di inizio anno (18,02 contro 14,60 USD/lb e 582,75 contro 506,5 USD/bu); caffè e cacao sono sotto (266,2 contro 357,3 USD/lb e 5.513 contro 5.871 USD/t). Il quadro suggerisce pressioni divergenti, non un rincaro generalizzato delle materie prime. Le quotazioni non corrispondono necessariamente ai costi di acquisto del gruppo: coperture, contratti e tempi di approvvigionamento non sono descritti nei dati.\n\nNe consegue che l’attenzione sui margini va calibrata per categoria e ricetta, senza presumere che i ribassi di alcuni input compensino automaticamente energia o rincari di altri. Le notizie disponibili non forniscono evidenze specifiche su consumi, prezzi al dettaglio, promozioni o dinamiche della private label: non è quindi possibile dedurre come la pressione sui costi si stia già riflettendo sulla domanda o sul potere negoziale del retail.",
+          "text": "I prezzi all’8 dicembre mostrano andamenti differenti rispetto all’inizio dell’anno: grano a 574,25 USD/bu contro 506,5, zucchero a 17,66 USD/lb contro 14,6, caffè a 264,65 contro 357,3 e cacao a 5.412 USD/t contro 5.871. Il confronto segnala rincari per grano e zucchero e livelli inferiori per caffè e cacao; non basta però a stabilire l’andamento dei costi effettivi del gruppo, che dipende anche da specifiche, coperture, valute e tempi di approvvigionamento. Per rame e alluminio, le quotazioni risultano anch’esse inferiori ai valori di inizio anno, ma i dati non permettono di stimarne il peso sui costi FMCG.\n\nNel complesso emerge una volatilità selettiva, non un rincaro generalizzato delle materie prime. La risposta più utile è verificare dove l’esposizione a energia, grano e zucchero è più concentrata e confrontarla con le componenti in calo, evitando trasferimenti di prezzo o revisioni di margine basati su segnali isolati. Le news disponibili non offrono elementi sufficienti per concludere che consumi, retail o competitività delle private label stiano già cambiando.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Aggiornamento di gas e PUN su date e riferimenti comparabili, per valutare l’effettiva direzione dei costi energetici.",
-    "Evoluzione di zucchero e grano e confronto con caffè e cacao, tenendo conto dei contratti e delle coperture del gruppo."
+    "Evoluzione delle quotazioni energetiche, tenendo distinti PUN e future TTF e verificando l’allineamento delle date.",
+    "Grano e zucchero rispetto a caffè e cacao, con attenzione all’effettiva esposizione d’acquisto e alle coperture."
   ]
 }
