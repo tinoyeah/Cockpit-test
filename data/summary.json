@@ -1,33 +1,34 @@
 {
-  "updated_at": "2026-12-08T14:05:59.331Z",
-  "headline": "Energia e alcune materie prime restano sotto pressione, mentre i prezzi agricoli si muovono in direzioni diverse",
-  "intro": "Il quadro di oggi non segnala una pressione uniforme sui costi: energia, grano e zucchero mostrano elementi di attenzione, mentre caffè e cacao sono sotto i livelli di inizio anno. Per un gruppo food/FMCG, la priorità è leggere l’esposizione per categoria e mercato, senza assumere che il movimento di una commodity descriva l’intero paniere.",
+  "updated_at": "2026-12-09T16:14:02Z",
+  "headline": "Energia e materie prime disegnano una pressione sui costi disomogenea, mentre i prezzi alimentari in Cina restano deboli",
+  "intro": "La giornata restituisce un quadro di costi non uniformi: l’energia e alcuni input alimentari restano elementi di attenzione, mentre caffè e cacao quotano sotto i livelli di inizio anno. Sul fronte della domanda, il calo dei prezzi alimentari in Cina suggerisce un contesto di debolezza dei prezzi, ma i dati disponibili non consentono di dedurne l’andamento dei volumi.",
   "sections": [
     {
-      "title": "Una pressione energetica da non sottovalutare, ma da leggere con cautela",
+      "title": "Una pressione sui costi che cambia da un input all’altro",
       "items": [
         {
           "title": "",
-          "text": "La notizia sul rialzo del gas, con la quotazione indicata intorno a 76 €/MWh, richiama la sensibilità dei costi energetici. I dati di mercato aggiungono un segnale di attenzione: il PUN Index GME è a 254,13 €/MWh l’8 dicembre, mentre il future Dutch TTF è a 88,451 €/MWh, ma riferito al 20 novembre. Sono indicatori diversi e con date non coincidenti; non è quindi corretto usarli come un’unica serie o come prova di un movimento giornaliero omogeneo.\n\nPer le attività food/FMCG, energia e materie prime possono incidere sui costi di produzione e di trasformazione, ma i file non quantificano l’impatto sui singoli gruppi né documentano effetti su prezzi al consumo, promozioni o domanda. La lettura manageriale è dunque di esposizione da monitorare, non di margine già compromesso: l’effetto dipenderà dai contratti di acquisto, dai tempi di copertura e dalla possibilità di trasferire i costi, elementi qui non disponibili.",
-          "market": "",
+          "text": "Il segnale operativo più immediato è l’energia: il PUN Index GME è a 243,08 €/MWh il 9 dicembre, mentre la notizia disponibile segnala il gas in rialzo vicino a 76 €/MWh. La quotazione TTF riportata nel file di mercato è 88,451 €/MWh, ma si riferisce al 20 novembre: date e riferimenti diversi impongono cautela nel confrontare direttamente i valori. Per un gruppo food/FMCG, la combinazione richiama l’attenzione sull’esposizione energetica di produzione e logistica, senza indicare da sola l’impatto sui costi aziendali.\n\nAnche le materie prime presentano andamenti divergenti rispetto all’inizio dell’anno: zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; rame e alluminio mostrano variazioni più contenute. Il quadro suggerisce che la pressione sui margini potrebbe dipendere dal mix di acquisti, dai tempi di copertura e dalla capacità di trasferire i costi, elementi che i dati forniti non dettagliano. Non emerge quindi una dinamica unica di inflazione degli input, ma la necessità di seguirne separatamente le componenti.",
+          "market": "Globale; energia e materie prime",
           "link": ""
         }
       ]
     },
     {
-      "title": "Il paniere delle commodity si diverge: serve una risposta selettiva",
+      "title": "Prezzi alimentari deboli in Cina: il segnale da leggere insieme ai costi",
       "items": [
         {
           "title": "",
-          "text": "I prezzi all’8 dicembre mostrano andamenti differenti rispetto all’inizio dell’anno: grano a 574,25 USD/bu contro 506,5, zucchero a 17,66 USD/lb contro 14,6, caffè a 264,65 contro 357,3 e cacao a 5.412 USD/t contro 5.871. Il confronto segnala rincari per grano e zucchero e livelli inferiori per caffè e cacao; non basta però a stabilire l’andamento dei costi effettivi del gruppo, che dipende anche da specifiche, coperture, valute e tempi di approvvigionamento. Per rame e alluminio, le quotazioni risultano anch’esse inferiori ai valori di inizio anno, ma i dati non permettono di stimarne il peso sui costi FMCG.\n\nNel complesso emerge una volatilità selettiva, non un rincaro generalizzato delle materie prime. La risposta più utile è verificare dove l’esposizione a energia, grano e zucchero è più concentrata e confrontarla con le componenti in calo, evitando trasferimenti di prezzo o revisioni di margine basati su segnali isolati. Le news disponibili non offrono elementi sufficienti per concludere che consumi, retail o competitività delle private label stiano già cambiando.",
-          "market": "",
+          "text": "In Cina l’inflazione complessiva è indicata allo 0,6% a novembre, mentre i prezzi alimentari risultano in calo del 3,7%. È un fatto compatibile con un ambiente di prezzi alimentari deboli; non prova, però, una contrazione dei consumi né chiarisce se il movimento dipenda da categorie, offerta o comportamento d’acquisto. Per un operatore internazionale, il dato invita a evitare assunzioni uniformi sulla possibilità di aumentare i prezzi e a valutare con attenzione il contesto locale.\n\nNel complesso, la giornata mette in evidenza una possibile forbice tra costi operativi ancora sensibili all’energia e agli input in rialzo, e mercati in cui la dinamica dei prezzi alimentari può essere più debole. La priorità manageriale è verificare l’esposizione effettiva per mercato e categoria, monitorando prezzi di acquisto, condizioni commerciali e risposta della domanda prima di trarre conclusioni su margini o pricing. Il tema della sicurezza idrica è richiamato da una conferenza ONU su acqua e sicurezza alimentare, ma le informazioni disponibili non consentono di quantificarne impatti o decisioni imminenti.",
+          "market": "Cina; scenario globale",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Evoluzione delle quotazioni energetiche, tenendo distinti PUN e future TTF e verificando l’allineamento delle date.",
-    "Grano e zucchero rispetto a caffè e cacao, con attenzione all’effettiva esposizione d’acquisto e alle coperture."
+    "Andamento del PUN e del gas nei prossimi aggiornamenti, tenendo distinti i riferimenti e le date delle quotazioni.",
+    "Evoluzione di zucchero e grano rispetto a caffè e cacao, per valutare l’effetto netto sul mix di approvvigionamento.",
+    "Prezzi alimentari in Cina e segnali successivi sulla domanda, non desumibili dai soli dati odierni."
   ]
 }
