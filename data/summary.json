@@ -1,34 +1,33 @@
 {
-  "updated_at": "2026-12-09T16:14:02Z",
-  "headline": "Energia e materie prime disegnano una pressione sui costi disomogenea, mentre i prezzi alimentari in Cina restano deboli",
-  "intro": "La giornata restituisce un quadro di costi non uniformi: l’energia e alcuni input alimentari restano elementi di attenzione, mentre caffè e cacao quotano sotto i livelli di inizio anno. Sul fronte della domanda, il calo dei prezzi alimentari in Cina suggerisce un contesto di debolezza dei prezzi, ma i dati disponibili non consentono di dedurne l’andamento dei volumi.",
+  "updated_at": "2026-12-10T17:54:01.152Z",
+  "headline": "Energia e tassi tornano al centro: per l’FMCG cresce l’incertezza sui costi, mentre le materie prime si muovono in direzioni diverse",
+  "intro": "Il quadro della giornata combina condizioni finanziarie meno accomodanti e nuovi segnali di tensione energetica. Per un gruppo food/FMCG internazionale, il punto non è un rincaro uniforme degli input: i prezzi delle commodity mostrano andamenti divergenti e richiedono una lettura selettiva di costi e coperture.",
   "sections": [
     {
-      "title": "Una pressione sui costi che cambia da un input all’altro",
+      "title": "Una doppia pressione potenziale su costi e finanziamento",
       "items": [
         {
           "title": "",
-          "text": "Il segnale operativo più immediato è l’energia: il PUN Index GME è a 243,08 €/MWh il 9 dicembre, mentre la notizia disponibile segnala il gas in rialzo vicino a 76 €/MWh. La quotazione TTF riportata nel file di mercato è 88,451 €/MWh, ma si riferisce al 20 novembre: date e riferimenti diversi impongono cautela nel confrontare direttamente i valori. Per un gruppo food/FMCG, la combinazione richiama l’attenzione sull’esposizione energetica di produzione e logistica, senza indicare da sola l’impatto sui costi aziendali.\n\nAnche le materie prime presentano andamenti divergenti rispetto all’inizio dell’anno: zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; rame e alluminio mostrano variazioni più contenute. Il quadro suggerisce che la pressione sui margini potrebbe dipendere dal mix di acquisti, dai tempi di copertura e dalla capacità di trasferire i costi, elementi che i dati forniti non dettagliano. Non emerge quindi una dinamica unica di inflazione degli input, ma la necessità di seguirne separatamente le componenti.",
-          "market": "Globale; energia e materie prime",
+          "text": "La Fed ha aumentato i tassi di 0,25 punti percentuali e sono attesi altri due rialzi nel 2027. In parallelo, le notizie riportano tensioni a Hormuz con gas e petrolio in aumento; il mercato mostra un PUN italiano di 242,62 €/MWh il 10 dicembre, mentre il future TTF è a 88,451 €/MWh al 20 novembre, contro 29,004 a inizio anno. Le date non coincidono, ma i dati indicano che l’esposizione energetica merita attenzione.\n\nPer il gruppo, la combinazione potrebbe pesare sia sui costi operativi — in particolare dove energia e trasporti sono rilevanti — sia sul costo del capitale e sulla valutazione degli investimenti. Non ci sono dati sufficienti per concludere che domanda o margini siano già peggiorati; sarà importante distinguere l’effetto dei prezzi spot da quello dei contratti e delle coperture.",
+          "market": "Globale",
           "link": ""
         }
       ]
     },
     {
-      "title": "Prezzi alimentari deboli in Cina: il segnale da leggere insieme ai costi",
+      "title": "Il costo degli input non segue una sola direzione",
       "items": [
         {
           "title": "",
-          "text": "In Cina l’inflazione complessiva è indicata allo 0,6% a novembre, mentre i prezzi alimentari risultano in calo del 3,7%. È un fatto compatibile con un ambiente di prezzi alimentari deboli; non prova, però, una contrazione dei consumi né chiarisce se il movimento dipenda da categorie, offerta o comportamento d’acquisto. Per un operatore internazionale, il dato invita a evitare assunzioni uniformi sulla possibilità di aumentare i prezzi e a valutare con attenzione il contesto locale.\n\nNel complesso, la giornata mette in evidenza una possibile forbice tra costi operativi ancora sensibili all’energia e agli input in rialzo, e mercati in cui la dinamica dei prezzi alimentari può essere più debole. La priorità manageriale è verificare l’esposizione effettiva per mercato e categoria, monitorando prezzi di acquisto, condizioni commerciali e risposta della domanda prima di trarre conclusioni su margini o pricing. Il tema della sicurezza idrica è richiamato da una conferenza ONU su acqua e sicurezza alimentare, ma le informazioni disponibili non consentono di quantificarne impatti o decisioni imminenti.",
-          "market": "Cina; scenario globale",
+          "text": "I prezzi disponibili suggeriscono pressioni selettive: zucchero e grano sono sopra i livelli di inizio anno, mentre caffè e cacao sono sotto; rame e alluminio risultano anch’essi inferiori ai rispettivi valori iniziali. La fotografia non consente di stimare l’impatto sui costi del gruppo senza conoscere mix, tempi di acquisto, valute e coperture, ma sconsiglia di trattare l’inflazione degli input come un fenomeno omogeneo.\n\nLa priorità manageriale è quindi aggiornare la vista per categoria e mercato, verificando quanto dei movimenti possa trasferirsi ai costi effettivi e quanto sia già incorporato nei prezzi o negli accordi di fornitura. Le notizie disponibili non documentano variazioni di consumi, promozioni o potere negoziale del retail: non è possibile dedurne oggi un effetto sui volumi o sulla capacità di trasferire i costi ai clienti.",
+          "market": "Globale",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Andamento del PUN e del gas nei prossimi aggiornamenti, tenendo distinti i riferimenti e le date delle quotazioni.",
-    "Evoluzione di zucchero e grano rispetto a caffè e cacao, per valutare l’effetto netto sul mix di approvvigionamento.",
-    "Prezzi alimentari in Cina e segnali successivi sulla domanda, non desumibili dai soli dati odierni."
+    "Evoluzione di gas e petrolio in relazione alle tensioni a Hormuz, distinguendo gli aggiornamenti di mercato dai valori con data meno recente.",
+    "Prossimi segnali della Fed e andamento di zucchero e grano, per valutare l’esposizione finanziaria e i costi di approvvigionamento."
   ]
 }
