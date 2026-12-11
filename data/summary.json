@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T17:54:01.152Z",
-  "headline": "Energia e tassi tornano al centro: per l’FMCG cresce l’incertezza sui costi, mentre le materie prime si muovono in direzioni diverse",
-  "intro": "Il quadro della giornata combina condizioni finanziarie meno accomodanti e nuovi segnali di tensione energetica. Per un gruppo food/FMCG internazionale, il punto non è un rincaro uniforme degli input: i prezzi delle commodity mostrano andamenti divergenti e richiedono una lettura selettiva di costi e coperture.",
+  "updated_at": "2026-12-11T19:12:58.902Z",
+  "headline": "Tassi in rialzo ed energia cara, ma le materie prime alimentari si muovono in modo divergente",
+  "intro": "La giornata combina una stretta monetaria negli Stati Uniti con segnali di costo energetico elevato, mentre le quotazioni delle commodity non delineano un rincaro generalizzato. Per un gruppo FMCG internazionale, il quadro suggerisce di leggere insieme costo del capitale ed esposizioni operative, mantenendo una vista selettiva per singolo input.",
   "sections": [
     {
-      "title": "Una doppia pressione potenziale su costi e finanziamento",
+      "title": "Energia e tassi ampliano l’attenzione sui costi",
       "items": [
         {
           "title": "",
-          "text": "La Fed ha aumentato i tassi di 0,25 punti percentuali e sono attesi altri due rialzi nel 2027. In parallelo, le notizie riportano tensioni a Hormuz con gas e petrolio in aumento; il mercato mostra un PUN italiano di 242,62 €/MWh il 10 dicembre, mentre il future TTF è a 88,451 €/MWh al 20 novembre, contro 29,004 a inizio anno. Le date non coincidono, ma i dati indicano che l’esposizione energetica merita attenzione.\n\nPer il gruppo, la combinazione potrebbe pesare sia sui costi operativi — in particolare dove energia e trasporti sono rilevanti — sia sul costo del capitale e sulla valutazione degli investimenti. Non ci sono dati sufficienti per concludere che domanda o margini siano già peggiorati; sarà importante distinguere l’effetto dei prezzi spot da quello dei contratti e delle coperture.",
+          "text": "La Fed ha alzato i tassi di 0,25 punti percentuali; le notizie indicano inoltre che il mercato si attende altri due rialzi nel 2027. Sul fronte energetico, è riportato un gas a 76,6 €/MWh il 10 dicembre; tra i dati di mercato, il PUN italiano è a 233,74 €/MWh l’11 dicembre e il future TTF a 88,451 €/MWh il 20 novembre, contro 29,004 a inizio anno. Le date e gli indicatori non sono omogenei, ma il livello del TTF rispetto all’inizio dell’anno e il dato spot italiano rendono l’energia un’esposizione da seguire.\n\nPer il gruppo, tassi più alti potrebbero aumentare il costo del finanziamento e rendere più selettive le decisioni d’investimento; l’energia può incidere sui costi industriali e logistici in funzione dei contratti, dei consumi e delle coperture. Sono implicazioni potenziali, non evidenza di un impatto già realizzato: nei dati non compaiono informazioni su margini, volumi, condizioni di acquisto o trasferimento dei costi ai prezzi.",
           "market": "Globale",
           "link": ""
         }
       ]
     },
     {
-      "title": "Il costo degli input non segue una sola direzione",
+      "title": "Le commodity alimentari chiedono una lettura per categoria",
       "items": [
         {
           "title": "",
-          "text": "I prezzi disponibili suggeriscono pressioni selettive: zucchero e grano sono sopra i livelli di inizio anno, mentre caffè e cacao sono sotto; rame e alluminio risultano anch’essi inferiori ai rispettivi valori iniziali. La fotografia non consente di stimare l’impatto sui costi del gruppo senza conoscere mix, tempi di acquisto, valute e coperture, ma sconsiglia di trattare l’inflazione degli input come un fenomeno omogeneo.\n\nLa priorità manageriale è quindi aggiornare la vista per categoria e mercato, verificando quanto dei movimenti possa trasferirsi ai costi effettivi e quanto sia già incorporato nei prezzi o negli accordi di fornitura. Le notizie disponibili non documentano variazioni di consumi, promozioni o potere negoziale del retail: non è possibile dedurne oggi un effetto sui volumi o sulla capacità di trasferire i costi ai clienti.",
+          "text": "Le quotazioni rispetto all’inizio dell’anno sono divergenti: zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; anche rame e alluminio risultano inferiori. Non emerge quindi una pressione uniforme sugli input. La rilevanza economica per ciascuna attività dipenderà dal mix di acquisti, dalle tempistiche, dalle valute e dalle coperture, elementi non specificati nei file.\n\nLa lettura manageriale è di evitare una risposta generalizzata su prezzi e margini: conviene verificare l’esposizione effettiva per categoria e mercato, separando gli aumenti osservati dalle voci in calo. Le notizie disponibili non documentano variazioni di consumi, promozioni o comportamento del retail, perciò non consentono conclusioni sulla domanda né sulla capacità di trasferire eventuali costi.",
           "market": "Globale",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Evoluzione di gas e petrolio in relazione alle tensioni a Hormuz, distinguendo gli aggiornamenti di mercato dai valori con data meno recente.",
-    "Prossimi segnali della Fed e andamento di zucchero e grano, per valutare l’esposizione finanziaria e i costi di approvvigionamento."
+    "Aggiornamento delle quotazioni energetiche, con attenzione alle date dei dati PUN e TTF e alla loro relazione con i costi effettivi.",
+    "Evoluzione della politica Fed e delle quotazioni di zucchero e grano, per verificare l’eventuale impatto su finanziamento e approvvigionamenti."
   ]
 }
