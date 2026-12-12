@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-11T19:12:58.902Z",
-  "headline": "Tassi in rialzo ed energia cara, ma le materie prime alimentari si muovono in modo divergente",
-  "intro": "La giornata combina una stretta monetaria negli Stati Uniti con segnali di costo energetico elevato, mentre le quotazioni delle commodity non delineano un rincaro generalizzato. Per un gruppo FMCG internazionale, il quadro suggerisce di leggere insieme costo del capitale ed esposizioni operative, mantenendo una vista selettiva per singolo input.",
+  "updated_at": "2026-12-12T17:54:10.674Z",
+  "headline": "La pressione sui costi resta disomogenea: energia e alcune commodity agricole richiedono attenzione sui margini.",
+  "intro": "Il quadro disponibile non segnala una dinamica uniforme dei costi: energia, grano e zucchero mostrano elementi di pressione, mentre caffè e cacao risultano sotto i livelli di inizio anno. Per un gruppo food/FMCG, la priorità è leggere l’esposizione per categoria e mercato, senza assumere che il sollievo su alcune materie prime compensi automaticamente gli aumenti altrove.",
   "sections": [
     {
-      "title": "Energia e tassi ampliano l’attenzione sui costi",
+      "title": "Un costo industriale ancora esposto, ma non in modo uniforme",
       "items": [
         {
           "title": "",
-          "text": "La Fed ha alzato i tassi di 0,25 punti percentuali; le notizie indicano inoltre che il mercato si attende altri due rialzi nel 2027. Sul fronte energetico, è riportato un gas a 76,6 €/MWh il 10 dicembre; tra i dati di mercato, il PUN italiano è a 233,74 €/MWh l’11 dicembre e il future TTF a 88,451 €/MWh il 20 novembre, contro 29,004 a inizio anno. Le date e gli indicatori non sono omogenei, ma il livello del TTF rispetto all’inizio dell’anno e il dato spot italiano rendono l’energia un’esposizione da seguire.\n\nPer il gruppo, tassi più alti potrebbero aumentare il costo del finanziamento e rendere più selettive le decisioni d’investimento; l’energia può incidere sui costi industriali e logistici in funzione dei contratti, dei consumi e delle coperture. Sono implicazioni potenziali, non evidenza di un impatto già realizzato: nei dati non compaiono informazioni su margini, volumi, condizioni di acquisto o trasferimento dei costi ai prezzi.",
-          "market": "Globale",
+          "text": "I dati di mercato mostrano grano e zucchero sopra i rispettivi livelli di inizio anno, mentre caffè e cacao sono sotto. È un quadro selettivo, non una svolta generalizzata dei costi: l’effetto economico dipende dal mix di acquisti e prodotti del gruppo e i dati disponibili non quantificano l’incidenza sui singoli conti economici.\n\nSul fronte energetico, la notizia del 10 dicembre segnala un rialzo del gas a 76,6 €/MWh; il PUN riportato per il 12 dicembre è 213,97 €/MWh, mentre il dato TTF disponibile è aggiornato al 20 novembre. Date e indicatori non sono direttamente omogenei e non consentono di ricostruire una traiettoria unica. Managerialmente, la combinazione suggerisce di mantenere alta l’attenzione su energia e input agricoli in budget e negoziazioni, valutando separatamente coperture, timing degli acquisti e possibilità di trasferire i costi sui prezzi senza compromettere volumi e competitività.",
+          "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Le commodity alimentari chiedono una lettura per categoria",
+      "title": "La risposta strategica va letta sul portafoglio, non solo sui prezzi",
       "items": [
         {
           "title": "",
-          "text": "Le quotazioni rispetto all’inizio dell’anno sono divergenti: zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; anche rame e alluminio risultano inferiori. Non emerge quindi una pressione uniforme sugli input. La rilevanza economica per ciascuna attività dipenderà dal mix di acquisti, dalle tempistiche, dalle valute e dalle coperture, elementi non specificati nei file.\n\nLa lettura manageriale è di evitare una risposta generalizzata su prezzi e margini: conviene verificare l’esposizione effettiva per categoria e mercato, separando gli aumenti osservati dalle voci in calo. Le notizie disponibili non documentano variazioni di consumi, promozioni o comportamento del retail, perciò non consentono conclusioni sulla domanda né sulla capacità di trasferire eventuali costi.",
-          "market": "Globale",
+          "text": "La notizia dell’acquisizione di Paolini Food da parte di Sabelli, presentata come un ampliamento in Romagna con formaggi e piadine, offre un esempio concreto di espansione del portafoglio attraverso un’operazione locale. I dati non riportano valore, condizioni o sinergie attese, quindi non permettono di stimarne l’impatto economico né di concludere che sia in corso una più ampia ondata di consolidamento.\n\nPer un gruppo internazionale, il punto manageriale è considerare insieme la pressione selettiva sugli input e le scelte di posizionamento: l’evoluzione dei margini dipenderà anche da mix, disciplina dei prezzi e capacità di valorizzare il portafoglio nei diversi mercati. Le informazioni disponibili non descrivono domanda, promozioni o risposta dei consumatori; sarà quindi importante non confondere i segnali sulle materie prime con evidenze di elasticità o di tenuta dei volumi.",
+          "market": "",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Aggiornamento delle quotazioni energetiche, con attenzione alle date dei dati PUN e TTF e alla loro relazione con i costi effettivi.",
-    "Evoluzione della politica Fed e delle quotazioni di zucchero e grano, per verificare l’eventuale impatto su finanziamento e approvvigionamenti."
+    "Aggiornamento e comparabilità dei prezzi energetici, distinguendo PUN e gas TTF per data e indicatore.",
+    "Evoluzione di grano e zucchero rispetto ai livelli di inizio anno e ricadute sui costi di acquisto."
   ]
 }
