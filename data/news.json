@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13T17:15:00.666250+00:00",
+  "updated_at": "2026-12-14T18:51:09.815176+00:00",
   "items": [
+    {
+      "title": "Food design, vini e idee regalo: su HTSI inizia il count down delle feste - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEFqUmQweGEwSFdzOXZRY3N2VkhkU2tDRnVCY2l1QkFQNnFZd3phSjBoQlpxN3pvMnE4ZGFCWmZqMnpoTVZZdmR0bzRYZDFVSkJHWlpEb3pxNXJNc3ZsWmV2UDVBOUFZME1wak9vZnVlcWRLNGRHYk1qaGQ4RG4temRDdFVOSWJheDY1SDBKdV85Uy1vNmVralYwakhpaGxQMGhyVjNJRXg0bmJIMDhHeVh3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 23:29:04 GMT",
+      "category": "food_fmcg",
+      "market": "Globale",
+      "branch": "",
+      "source": "Il Sole 24 ORE",
+      "source_domain": "ilsole24ore.com",
+      "source_type": "stampa_economica",
+      "source_reliability": 5,
+      "source_anticipation": 3,
+      "relevance": "media",
+      "relevance_score": 5
+    },
     {
       "title": "*** Maserati: Santo Ficili lascia guida brand, Enrico Galliera nuovo Ceo - Il Sole 24 ORE",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Y3dWT196N1dFYVpkYlRPOVhObDJSOU5FQ3BNMkYwTlhJQWN6ODc1R19JOWR2RjJid0lPVF91dHVGWGlrTDdyNHpTTS1EQUFWVVp0RTlFTUVKemZCaWo5RnNfY0ZTMEREaGFHS2J6QlhWMHF0?oc=5",
@@ -60,21 +75,6 @@
       "source_anticipation": null,
       "relevance": "media",
       "relevance_score": 4
-    },
-    {
-      "title": "BIP Law & Tax con Sabelli nell’acquisizione di Paolini Food - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekNaWmtZY191cVVIVnc1V3A2bFk0MUVQMDZTdTIySFR3RmhvMHgwcUs1QUNod3hmVy1CckpVRjhrRFYzTk1pSl8wT0QzSW1DYkpLSFVmSGktcy1FRmVBc0Q0T0lqejZQM3dLVHoxV3YxRHB6WmRWanpYNTltSmo4dXhjMnJPS002VGVGQTlUeEx6d0QyOUdzLXJrUmppSlFqTzh3?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 15:20:00 GMT",
-      "category": "food_fmcg",
-      "market": "Globale",
-      "branch": "",
-      "source": "Il Sole 24 ORE",
-      "source_domain": "ntplusdiritto.ilsole24ore.com",
-      "source_type": "google_news",
-      "source_reliability": null,
-      "source_anticipation": null,
-      "relevance": "media",
-      "relevance_score": 3
     }
   ]
 }

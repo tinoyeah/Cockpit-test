@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T17:15:16.603Z",
-  "headline": "Costi di input divergenti: l’energia resta il rischio più evidente, mentre le materie prime alimentari si muovono in direzioni opposte",
-  "intro": "I dati di mercato non indicano un allentamento uniforme dei costi: energia e alcune commodity agricole restano elevate rispetto all’inizio dell’anno, mentre caffè e cacao quotano più in basso. Per un gruppo FMCG, il messaggio è gestire l’esposizione per singolo input e orizzonte di approvvigionamento, senza dedurre un miglioramento generalizzato dei margini.",
+  "updated_at": "2026-12-14T18:51:30Z",
+  "headline": "Il quadro dei costi resta disomogeneo: energia, zucchero e grano richiedono attenzione, mentre alcune materie prime si sono allentate.",
+  "intro": "La giornata non offre un segnale unitario su domanda o consumi: le notizie disponibili non bastano a delineare una tendenza commerciale. Il quadro più utile per il controllo di gruppo viene dai prezzi, che mostrano pressioni divergenti e quindi un impatto potenzialmente diverso tra categorie e mercati.",
   "sections": [
     {
-      "title": "Una pressione energetica ancora significativa, ma non omogenea",
+      "title": "Un paniere di input senza una direzione comune",
       "items": [
         {
           "title": "",
-          "text": "Il PUN è a 210,28 €/MWh il 13 dicembre; il TTF è a 88,451 €/MWh, con ultimo dato del 20 novembre, contro 29,004 a inizio anno. Sono osservazioni su date diverse e non descrivono da sole la dinamica dei costi effettivamente sostenuti dalle aziende, ma suggeriscono che l’energia meriti attenzione prioritaria nella pianificazione.\n\nLa lettura manageriale dipende dall’esposizione specifica: intensità energetica degli stabilimenti, contratti, coperture e tempi di trasferimento sui prezzi. In assenza di questi elementi non è possibile quantificare l’impatto sui margini né concludere che l’aumento delle quotazioni si sia già tradotto nei costi del gruppo.",
+          "text": "I dati al 14 dicembre collocano zucchero e grano sopra i rispettivi valori di inizio anno, mentre caffè e cacao sono sotto quei livelli; anche rame e alluminio risultano inferiori. Non emerge quindi un allentamento generalizzato dei costi: l’esposizione dipende dal mix di acquisti e prodotti del gruppo. Per un operatore food/FMCG questo rende più importante leggere i costi per categoria, anziché affidarsi a un’unica ipotesi sull’andamento delle materie prime.\n\nSul fronte energetico, il PUN è a 234,78 €/MWh il 14 dicembre, ma il file non fornisce un confronto storico; il TTF è a 88,451 €/MWh con ultima data disponibile 20 novembre e un valore di inizio anno di 29,004. Il riferimento del gas suggerisce una pressione rispetto all’inizio dell’anno, ma la data non aggiornata e l’assenza di una serie comparabile per il PUN limitano ciò che si può concludere sul costo energetico corrente. L’implicazione manageriale è mantenere distinta la lettura dei prezzi spot dai costi effettivi, che dipendono anche da coperture e tempi di approvvigionamento non documentati qui.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Commodity in direzioni diverse: nessun segnale unico per prezzi e margini",
+      "title": "Segnali commerciali deboli: meglio non anticipare conclusioni",
       "items": [
         {
           "title": "",
-          "text": "Rispetto ai valori di inizio anno, zucchero e grano risultano più alti, mentre caffè e cacao sono più bassi; anche rame e alluminio sono leggermente sotto i rispettivi riferimenti iniziali. Le date delle quotazioni non coincidono, quindi il confronto offre un orientamento e non una fotografia sincronizzata del mercato. Nel complesso, sembra emergere una pressione selettiva sulle diverse componenti di costo, non un movimento uniforme delle materie prime.\n\nPer la gestione commerciale e finanziaria, questo quadro rende più utile verificare l’esposizione per ricetta, mercato e copertura che applicare un’unica ipotesi d’inflazione agli acquisti. La news sull’acquisizione di Paolini Food segnala un’operazione nel comparto, ma i dati disponibili non ne specificano termini o razionale e non consentono di collegarla ai movimenti delle quotazioni. Le news non forniscono indicazioni sostanziali su consumi, prezzi retail o promozioni: la domanda non è quindi valutabile da questa selezione.",
+          "text": "Le notizie raccolte non documentano variazioni di prezzi al consumo, promozioni, private label o comportamento d’acquisto. Un contenuto editoriale sulle idee regalo e il food design in vista delle feste segnala un tema stagionale, ma da solo non consente di inferire domanda, vendite o propensione alla spesa. Non ci sono quindi elementi sufficienti per collegare quel segnale alle quotazioni delle materie prime o per dedurre che le imprese possano trasferire gli aumenti ai clienti.\n\nPer il CFO e il CEO, il punto operativo è evitare una lettura aggregata dei margini: gli input in rialzo e quelli in calo possono compensarsi solo in funzione dell’esposizione concreta, mentre prezzi di vendita, mix, contratti e cambi non sono descritti nei dati disponibili. Sarà importante monitorare l’aggiornamento dei prezzi energetici e verificare se le pressioni su zucchero e grano si riflettano nei costi effettivi e nelle decisioni commerciali.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Evoluzione delle quotazioni energetiche e loro trasmissione ai costi, considerando scadenze contrattuali e coperture.",
-    "Grano e zucchero rispetto a caffè e cacao: verificare se le divergenze persistono e come si riflettono sull’esposizione effettiva del portafoglio."
+    "Aggiornamento delle quotazioni energetiche, in particolare del TTF, il cui ultimo dato disponibile è del 20 novembre.",
+    "Andamento di zucchero e grano rispetto a caffè e cacao, per valutare l’esposizione effettiva del mix di acquisto."
   ]
 }
