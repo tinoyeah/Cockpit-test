@@ -1,34 +1,33 @@
 {
-  "updated_at": "2026-12-15T22:51:09.652Z",
-  "headline": "Costi in ordine sparso: energia da presidiare, materie prime agricole con andamenti divergenti",
-  "intro": "La giornata restituisce un quadro dei costi non uniforme, più che un segnale generale di inflazione o di allentamento. Per un gruppo food/FMCG internazionale, la lettura utile è per esposizione e categoria: le quotazioni si muovono in direzioni diverse e i dati disponibili non descrivono prezzi al consumo, domanda o trasferimento dei costi.",
+  "updated_at": "2026-12-16T14:06:22.397Z",
+  "headline": "Energia ancora onerosa, mentre le materie prime alimentari inviano segnali divergenti",
+  "intro": "Il quadro disponibile indica una pressione energetica significativa, affiancata da andamenti delle materie prime non uniformi. Per un gruppo food/FMCG, la lettura non è univoca: l’esposizione ai costi dipende da mix, contratti e tempi di trasferimento, elementi che questi dati non dettagliano.",
   "sections": [
     {
-      "title": "La pressione si concentra su energia e alcune commodity",
+      "title": "Il costo dell’energia resta il principale punto di attenzione",
       "items": [
         {
           "title": "",
-          "text": "Il segnale energetico è da seguire con attenzione: una notizia riporta il gas a 71,25 €/MWh, mentre il mercato indica un PUN di 228,82 €/MWh al 15 dicembre. Il valore TTF disponibile è 88,451 €/MWh, ma è riferito al 20 novembre; date e indicatori diversi non consentono di ricavare da questi numeri una misura omogenea del costo energetico corrente. Per produzione, trasporti e pianificazione dei margini, il quadro suggerisce quindi cautela: il prezzo riportato segnala un movimento, ma non basta a quantificarne l’impatto sui costi effettivi del gruppo.\n+\n+Sul fronte delle materie prime, zucchero e grano sono rispettivamente a 17,44 USD/lb e 562,75 USD/bu, sopra i valori di inizio anno (14,60 e 506,50). Caffè e cacao sono invece sotto i rispettivi livelli di inizio anno, così come rame e alluminio. Il fatto è una divergenza tra quotazioni, non una variazione dimostrata dei costi aziendali: l’effetto sui margini dipenderà da mix di acquisto, contratti, coperture e tempi di approvvigionamento, elementi non presenti nei dati.",
-          "market": "",
+          "text": "Il dato di mercato più recente mostra il PUN italiano a 238,83 €/MWh il 16 dicembre; la news ANSA del 15 dicembre riporta il gas a 71,25 €/MWh. Insieme suggeriscono un contesto energetico da non considerare ancora disteso, pur riferendosi a indicatori diversi. Il future TTF disponibile è pari a 88,451 €/MWh, ma è datato 20 novembre: non va letto come quotazione corrente né confrontato direttamente con i valori più recenti.\n\nPer le attività food/FMCG l’implicazione è soprattutto di presidio: energia e processi logistici possono incidere sui costi operativi, ma i file non quantificano l’esposizione del gruppo né indicano impatti sui prezzi al consumo o sui margini. È quindi prudente evitare di assumere un alleggerimento generalizzato dei costi.",
+          "market": "Italia; gas europeo",
           "link": ""
         }
       ]
     },
     {
-      "title": "Una gestione per categoria, senza anticipare il segnale commerciale",
+      "title": "Le materie prime si muovono in direzioni diverse",
       "items": [
         {
           "title": "",
-          "text": "Nel complesso non emerge una base sufficiente per trarre conclusioni su consumi, prezzi retail, promozioni o capacità di trasferire i costi: le notizie non riportano questi indicatori. Per il management, l’implicazione è evitare un’unica ipotesi di inflazione per il portafoglio e verificare l’esposizione effettiva di ciascuna categoria, mantenendo separata la volatilità delle quotazioni dall’impatto sui margini consuntivi.\n+\n+Sul versante commerciale, l’intesa Italia-Giappone per riaprire le importazioni di prosciutti rappresenta un possibile segnale di accesso a un mercato, ma non sono indicati tempi, volumi o ricadute economiche. È quindi un’opportunità da seguire, non ancora un contributo quantificabile alla crescita. Nel breve, il quadro complessivo invita a monitorare energia e input più esposti, insieme agli sviluppi concreti di accesso al mercato giapponese, senza dedurre cambiamenti di domanda non documentati.",
-          "market": "",
+          "text": "I confronti con l’inizio dell’anno mostrano zucchero e grano più alti, mentre caffè e cacao risultano più bassi; anche rame e alluminio sono sotto i rispettivi valori iniziali. Il quadro suggerisce pressioni differenziate per categoria, non un movimento uniforme dei costi di input. Le quotazioni, espresse in valute e unità diverse, non consentono di stimare da sole l’impatto economico netto né il costo effettivo di acquisto.\n\nPer il controllo di gestione, la lettura utile è mantenere analisi e coperture per singola esposizione, tenendo conto di contratti, cambi e ritardi di trasmissione, che qui non sono documentati. Le news disponibili non permettono invece conclusioni solide su domanda, consumi, promozioni o potere negoziale del retail: questi aspetti non sono sufficientemente rappresentati nei dati della giornata.",
+          "market": "Mercati globali",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Aggiornamento delle quotazioni energetiche e confronto coerente tra indicatori e date, in particolare per il TTF.",
-    "Evoluzione di zucchero e grano rispetto alle altre commodity e riscontro sui costi effettivi per categoria.",
-    "Tempi e condizioni operative della riapertura delle importazioni giapponesi di prosciutti."
+    "Evoluzione del PUN e nuove quotazioni del gas, distinguendo sempre prezzi spot e futures e verificando la data degli indicatori.",
+    "Direzione di grano e zucchero rispetto a caffè e cacao, per individuare eventuali cambiamenti nel profilo dei costi per categoria."
   ]
 }
