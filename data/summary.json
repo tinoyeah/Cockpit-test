@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T14:06:22.397Z",
-  "headline": "Energia ancora onerosa, mentre le materie prime alimentari inviano segnali divergenti",
-  "intro": "Il quadro disponibile indica una pressione energetica significativa, affiancata da andamenti delle materie prime non uniformi. Per un gruppo food/FMCG, la lettura non è univoca: l’esposizione ai costi dipende da mix, contratti e tempi di trasferimento, elementi che questi dati non dettagliano.",
+  "updated_at": "2026-12-17T09:28:33.284Z",
+  "headline": "Energia da presidiare, mentre le materie prime inviano segnali divergenti",
+  "intro": "La fotografia della giornata combina un costo elettrico italiano rilevante e una segnalazione di aumento del gas con quotazioni delle materie prime che non si muovono tutte nella stessa direzione. Per il food/FMCG, il messaggio è di pressione selettiva e incertezza sui costi, non di un’inflazione uniforme né di un quadro chiaro sulla domanda.",
   "sections": [
     {
-      "title": "Il costo dell’energia resta il principale punto di attenzione",
+      "title": "L’energia resta un’esposizione da monitorare",
       "items": [
         {
           "title": "",
-          "text": "Il dato di mercato più recente mostra il PUN italiano a 238,83 €/MWh il 16 dicembre; la news ANSA del 15 dicembre riporta il gas a 71,25 €/MWh. Insieme suggeriscono un contesto energetico da non considerare ancora disteso, pur riferendosi a indicatori diversi. Il future TTF disponibile è pari a 88,451 €/MWh, ma è datato 20 novembre: non va letto come quotazione corrente né confrontato direttamente con i valori più recenti.\n\nPer le attività food/FMCG l’implicazione è soprattutto di presidio: energia e processi logistici possono incidere sui costi operativi, ma i file non quantificano l’esposizione del gruppo né indicano impatti sui prezzi al consumo o sui margini. È quindi prudente evitare di assumere un alleggerimento generalizzato dei costi.",
+          "text": "Il PUN italiano è pari a 238,83 €/MWh il 16 dicembre; la notizia ANSA del giorno precedente segnala il gas a 71,25 €/MWh. Sono indicatori diversi e le date non coincidono: letti insieme indicano un’esposizione energetica da seguire, ma non consentono di ricostruire una serie omogenea o una tendenza univoca. Anche il future TTF disponibile (88,451 €/MWh) è datato 20 novembre e non rappresenta una quotazione corrente.\n\nPer un gruppo food/FMCG, l’energia può incidere sui costi di produzione e distribuzione; l’effetto effettivo dipende però da contratti, coperture e consumi, che qui non sono riportati. I dati non quantificano quindi l’impatto su margini o prezzi al consumo e non giustificano conclusioni sul pass-through.",
           "market": "Italia; gas europeo",
           "link": ""
         }
       ]
     },
     {
-      "title": "Le materie prime si muovono in direzioni diverse",
+      "title": "Il paniere degli input non segnala una pressione uniforme",
       "items": [
         {
           "title": "",
-          "text": "I confronti con l’inizio dell’anno mostrano zucchero e grano più alti, mentre caffè e cacao risultano più bassi; anche rame e alluminio sono sotto i rispettivi valori iniziali. Il quadro suggerisce pressioni differenziate per categoria, non un movimento uniforme dei costi di input. Le quotazioni, espresse in valute e unità diverse, non consentono di stimare da sole l’impatto economico netto né il costo effettivo di acquisto.\n\nPer il controllo di gestione, la lettura utile è mantenere analisi e coperture per singola esposizione, tenendo conto di contratti, cambi e ritardi di trasmissione, che qui non sono documentati. Le news disponibili non permettono invece conclusioni solide su domanda, consumi, promozioni o potere negoziale del retail: questi aspetti non sono sufficientemente rappresentati nei dati della giornata.",
+          "text": "Rispetto ai valori di inizio anno, zucchero e grano sono più alti, mentre caffè e cacao sono più bassi; anche rame e alluminio risultano inferiori. Le ultime quotazioni hanno date diverse e sono espresse in unità e valute non omogenee: il segnale utile è la divergenza fra input, non una misura dell’effetto netto sul costo del gruppo. Prezzi di acquisto, cambi, contratti e tempi di trasferimento non sono disponibili.\n\nManagerialmente, questo quadro suggerisce di leggere margini e fabbisogni per categoria e mercato, evitando un’unica ipotesi di inflazione o di sollievo sui costi. Le informazioni non consentono invece di dedurre come stiano evolvendo consumi, domanda, promozioni o condizioni del retail: sarà importante monitorare questi elementi separatamente prima di trarre conclusioni su volumi e pricing.",
           "market": "Mercati globali",
           "link": ""
         }

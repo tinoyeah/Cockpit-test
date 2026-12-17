@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:06:09.919161+00:00",
+  "updated_at": "2026-12-17T09:28:19.353384+00:00",
   "items": [
     {
       "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation - ANSA",
@@ -64,7 +64,7 @@
     {
       "title": "Il testamento di Warren Buffett: 160 miliardi in beneficenza, 20 milioni ai figli - Il Sole 24 ORE",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEhBeFZnY0ZWVnk2YUhCSDJ4RWRucDRrSGthQXczLWg3MnNTcDV0Njh4V3JVSDJXSjR1cHVGbTBHZ2hhdndQNXRqS2dENjI5RUo0UC16VXJpbUlCRzZsUHNEeE5EWkFCU214UEhzSzlON1lCQ1MwOGV0UTN0NWN1NE44dEp0SDlFVFg4TXMtWEdwOXZPUDdjdzJxd0RuUU1xSWpIOGtCaFdFVy1sZjlOSQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 15:52:57 GMT",
+      "pubDate": "Tue, 15 Dec 2026 15:50:04 GMT",
       "category": "vertici_societari",
       "market": "Globale",
       "branch": "",
@@ -77,9 +77,9 @@
       "relevance_score": 4
     },
     {
-      "title": "*** Ddl bilancio: Governo presenta emendamento soppressivo 'spalmacrediti' - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIdkRPSGdlYjEyeEg5aF9KajliWmRaUlB4Q19LcHVlMTJTcU03OWE2bXZnbW4yc09FWUpvRXlIME1ZbHpZSHpXc2RZeXRrWTM2aC0yUXV0X0p2QmFIOUUtM1lCZm96YjIxNDFaVU5mN0JHZFFH?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 15:03:10 GMT",
+      "title": "Piano industriale Maserati, le aziende cinesi coinvolte - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUJwdUpQQUFTYmt5VVRmSkRhajR5Q3U2dVNaa1E5S3V0NmlaRWw3YkJnR2tpRGFwU19tclhlUEF0SWJoc2lwbk9tcmNIeFBHeDNscUxOcG05VGlUbExxWEIxTWhoaV9pUGFpdTdaRlhpUkVNQVhIZzdvbDB2ZGsyT1RPdDdEZXBhLXo4S3RZN2pDXy1Ua3lB?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:09:39 GMT",
       "category": "vertici_societari",
       "market": "Globale",
       "branch": "",
@@ -103,6 +103,21 @@
       "source_type": "agenzia_stampa",
       "source_reliability": 4,
       "source_anticipation": null,
+      "relevance": "media",
+      "relevance_score": 4
+    },
+    {
+      "title": "Warren, Howard e il futuro di Berkshire - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTV2FOVlBGR2IxSlZKbE1sOWhmVHl4ZGdISkdsdHdYTk5FNGdXX2NRSlRIcHpGNjYyOUpEa0RpQUFHQkc0SUk3VllYZHFfSEdBNFoweHlMUl9YUTRtekI4YVgwWjZ0U3MtRlVnRDVBZk84OHE1c1VGOGVoU1lkUQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 09:12:12 GMT",
+      "category": "vertici_societari",
+      "market": "Globale",
+      "branch": "",
+      "source": "Il Sole 24 ORE",
+      "source_domain": "ilsole24ore.com",
+      "source_type": "stampa_economica",
+      "source_reliability": 5,
+      "source_anticipation": 3,
       "relevance": "media",
       "relevance_score": 4
     }
