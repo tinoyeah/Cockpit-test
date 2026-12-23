@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T09:57:33.970395+00:00",
+  "updated_at": "2026-12-23T09:43:24.983383+00:00",
   "items": [
     {
       "name": "PUN Index GME",
-      "value": 197.44,
+      "value": 187.88,
       "unit": "€/MWh",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "GME via Energy Index",
       "ytd_start": null,
       "ytd_start_date": null,
@@ -20,74 +20,74 @@
       "source": "ICE Endex Dutch TTF Natural Gas Futures",
       "ytd_start": 29.004,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 27.732,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 28.095,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Zucchero",
-      "value": 17.48,
+      "value": 17.45,
       "unit": "USD/lb",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance",
       "ytd_start": 14.6,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 15.2,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 15.29,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Caffè",
-      "value": 278.5,
+      "value": 276.3,
       "unit": "USD/lb",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance",
       "ytd_start": 357.3,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 346.95,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 345.15,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Cacao",
-      "value": 5822.0,
+      "value": 5802.0,
       "unit": "USD/t",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "Yahoo Finance",
-      "ytd_start": 5822.0,
-      "ytd_start_date": "2026-12-21",
-      "week52_start": 5822.0,
-      "week52_start_date": "2026-12-21"
+      "ytd_start": 5802.0,
+      "ytd_start_date": "2026-12-22",
+      "week52_start": 5802.0,
+      "week52_start_date": "2026-12-22"
     },
     {
       "name": "Grano",
-      "value": 556.0,
+      "value": 545.25,
       "unit": "USD/bu",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance",
       "ytd_start": 506.5,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 517.0,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 521.75,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Rame",
       "value": 5.45,
       "unit": "USD/lb",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance",
       "ytd_start": 5.64,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 5.48,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 5.5,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Alluminio",
-      "value": 2786.5,
+      "value": 2707.25,
       "unit": "USD/t",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "Yahoo Finance",
       "ytd_start": 2938.0,
       "ytd_start_date": "2026-01-02",
-      "week52_start": 2857.5,
-      "week52_start_date": "2025-12-23"
+      "week52_start": 2865.75,
+      "week52_start_date": "2025-12-24"
     },
     {
       "name": "Pomodoro industriale",
