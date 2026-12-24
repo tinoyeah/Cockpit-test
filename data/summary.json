@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T09:43:32.272Z",
-  "headline": "Costi delle commodity divergenti: l’energia resta il principale punto di attenzione, ma il quadro è incompleto",
-  "intro": "I dati di mercato non delineano una pressione uniforme sulle materie prime: zucchero e grano sono sopra i livelli di inizio anno, mentre il caffè è sensibilmente più basso. Il segnale più forte riguarda il gas, ma la quotazione disponibile è datata e va letta con cautela. Le notizie non offrono evidenze dirette sull’andamento di domanda, prezzi o retail food/FMCG.",
+  "updated_at": "2026-12-24T09:59:11.976Z",
+  "headline": "Energia e materie prime mandano segnali divergenti: margini da presidiare senza assumere un trasferimento uniforme",
+  "intro": "La lettura della giornata è dominata da costi energetici ancora da chiarire e da quotazioni delle commodity che si muovono in direzioni diverse. Per un gruppo food/FMCG questo suggerisce un presidio selettivo dei margini, non una conclusione generalizzata su inflazione o capacità di trasferire i costi. Le informazioni disponibili non danno invece evidenza sufficiente per valutare domanda, consumi o prezzi nel retail.",
   "sections": [
     {
-      "title": "Una pressione sui costi selettiva, non generalizzata",
+      "title": "L’intervento sull’energia apre un possibile cambiamento, ma il costo resta da verificare",
       "items": [
         {
           "title": "",
-          "text": "Il quadro delle commodity suggerisce esposizioni diverse per categoria. Rispetto ai valori di inizio anno riportati, lo zucchero è salito da 14,60 a 17,45 USD/lb e il grano da 506,5 a 545,25 USD/bu; il caffè è invece sceso da 357,3 a 276,3 USD/lb. Per un gruppo FMCG questo mix può tradursi in andamenti differenti del costo del venduto e del margine tra prodotti, ma i dati non consentono di stimare l’impatto: mancano informazioni su volumi acquistati, coperture, tempi di approvvigionamento e composizione dei costi.\n\nL’energia merita attenzione specifica: il PUN è a 187,88 €/MWh il 22 dicembre, mentre il TTF è a 88,451 €/MWh, ma la relativa quotazione è del 20 novembre. Il TTF risulta molto sopra il valore di inizio anno indicato (29,004 €/MWh), tuttavia la distanza temporale rende necessaria una verifica prima di usarlo come indicatore aggiornato. Se il livello energetico persistesse, potrebbe pesare sui costi di produzione e logistica; i dati disponibili non dimostrano però né la persistenza né l’entità del trasferimento ai costi aziendali.",
+          "text": "Il Decreto Bollette è diventato legge e prevede un price cap al gas destinato alla produzione elettrica. È un intervento potenzialmente rilevante per un settore ad alta intensità energetica come il food, ma i dati disponibili non ne quantificano l’effetto né consentono di concludere che si tradurrà in una riduzione dei costi per le imprese.\n\nIl PUN è pari a 191,71 €/MWh al 23 dicembre, mentre l’ultima quotazione del TTF riportata è 88,451 €/MWh, ma risale al 20 novembre. Il TTF è nettamente sopra il valore di inizio anno indicato; la diversa data di rilevazione impone però cautela nel confrontarlo con il PUN o nel trattarlo come segnale aggiornato. Managerialmente, la priorità è verificare il passaggio dall’intervento normativo e dai prezzi di mercato alle condizioni effettive di acquisto e ai costi energetici del gruppo.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Poche evidenze per leggere domanda e prezzi di vendita",
+      "title": "Le pressioni sulle materie prime sono selettive, mentre la domanda resta fuori fuoco",
       "items": [
         {
           "title": "",
-          "text": "Le notizie disponibili non documentano sviluppi specifici su consumi alimentari, promozioni, private label o strategie di prezzo nel retail. La richiesta di un’area di crisi per il distretto del divano segnala difficoltà in un comparto manifatturiero non alimentare, ma non è sufficiente per dedurre un indebolimento della domanda FMCG o condizioni analoghe nella filiera food. Di conseguenza, oggi il quadro sostiene più una lettura di volatilità e diversa esposizione ai costi che una conclusione sulla capacità di trasferire prezzi o sulla tenuta dei volumi.\n\nAnche il cacao, pur quotato a 5.802 USD/t, non ha una serie comparabile: il dato iniziale e quello corrente riportano la stessa data, quindi non indicano una variazione. Non sono inoltre presenti cambi: l’effetto valutario sulle materie prime quotate in USD non è valutabile con questi file. Per le decisioni di margine, sarà quindi importante affiancare alle quotazioni aggiornate i dati interni su coperture, acquisti e dinamica dei volumi.",
+          "text": "Le quotazioni non indicano una tensione uniforme: rispetto ai livelli di inizio anno riportati, zucchero e grano sono più alti (rispettivamente 17,12 contro 14,60 USD/lb e 552,75 contro 506,5 USD/bu), mentre il caffè è più basso (282,65 contro 357,3 USD/lb). Il cacao è a 5.812 USD/t, ma il dato iniziale coincide con la data corrente e non offre una base utile per misurare la variazione. Questo quadro può riflettersi in modo diverso sui costi per categoria e quindi sui margini, ma non permette di stimare l’impatto aziendale senza dati su coperture, tempi e condizioni di acquisto.\n\nNei file non emergono segnali specifici su consumi alimentari, promozioni, private label o prezzi di vendita. Non è quindi possibile stabilire se l’eventuale pressione sui costi stia già influenzando la domanda o il potere di prezzo del retail. Per le decisioni commerciali e di margine, sarà importante affiancare alle quotazioni aggiornate la lettura interna di acquisti, coperture e volumi.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Aggiornamento e andamento del TTF, la cui quotazione disponibile è del 20 novembre, e del PUN rispetto ai costi energetici effettivi.",
-    "Evoluzione di zucchero e grano e verifica dell’impatto sui costi d’acquisto e sui margini per categoria."
+    "Aggiornamento del TTF e andamento del PUN, verificando l’effetto del price cap sulle condizioni energetiche effettive.",
+    "Evoluzione di zucchero, grano e caffè e relativo impatto sui costi d’acquisto e sui margini per categoria."
   ]
 }
