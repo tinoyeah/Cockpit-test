@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T09:59:04.589636+00:00",
+  "updated_at": "2026-12-25T10:03:17.818378+00:00",
   "items": [
     {
       "name": "PUN Index GME",
-      "value": 191.71,
+      "value": 178.56,
       "unit": "€/MWh",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "GME via Energy Index",
       "ytd_start": null,
       "ytd_start_date": null,
@@ -25,7 +25,7 @@
     },
     {
       "name": "Zucchero",
-      "value": 17.12,
+      "value": 17.5,
       "unit": "USD/lb",
       "date": "2026-12-24",
       "source": "Yahoo Finance",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Caffè",
-      "value": 282.65,
+      "value": 293.15,
       "unit": "USD/lb",
       "date": "2026-12-24",
       "source": "Yahoo Finance",
@@ -47,18 +47,18 @@
     },
     {
       "name": "Cacao",
-      "value": 5812.0,
+      "value": 5692.0,
       "unit": "USD/t",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Yahoo Finance",
-      "ytd_start": 5812.0,
-      "ytd_start_date": "2026-12-23",
-      "week52_start": 5812.0,
-      "week52_start_date": "2026-12-23"
+      "ytd_start": 5692.0,
+      "ytd_start_date": "2026-12-24",
+      "week52_start": 5692.0,
+      "week52_start_date": "2026-12-24"
     },
     {
       "name": "Grano",
-      "value": 552.75,
+      "value": 550.25,
       "unit": "USD/bu",
       "date": "2026-12-24",
       "source": "Yahoo Finance",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Alluminio",
-      "value": 2681.75,
+      "value": 2644.5,
       "unit": "USD/t",
       "date": "2026-12-24",
       "source": "Yahoo Finance",
