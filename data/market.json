@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T09:58:00.469217+00:00",
+  "updated_at": "2026-12-28T11:01:50.764922+00:00",
   "items": [
     {
       "name": "PUN Index GME",
-      "value": 148.3,
+      "value": 176.19,
       "unit": "€/MWh",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "source": "GME via Energy Index",
       "ytd_start": null,
       "ytd_start_date": null,
@@ -58,9 +58,9 @@
     },
     {
       "name": "Grano",
-      "value": 549.75,
+      "value": 544.0,
       "unit": "USD/bu",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "Yahoo Finance",
       "ytd_start": 506.5,
       "ytd_start_date": "2026-01-02",
@@ -69,9 +69,9 @@
     },
     {
       "name": "Rame",
-      "value": 5.51,
+      "value": 5.47,
       "unit": "USD/lb",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "Yahoo Finance",
       "ytd_start": 5.64,
       "ytd_start_date": "2026-01-02",
@@ -80,9 +80,9 @@
     },
     {
       "name": "Alluminio",
-      "value": 2624.5,
+      "value": 2644.5,
       "unit": "USD/t",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "source": "Yahoo Finance",
       "ytd_start": 2938.0,
       "ytd_start_date": "2026-01-02",
