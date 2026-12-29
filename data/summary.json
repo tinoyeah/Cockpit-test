@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-28T11:01:58.410Z",
-  "headline": "Energia sotto pressione, mentre le materie prime alimentari si muovono in direzioni diverse",
-  "intro": "Il segnale più immediato della giornata è il rialzo del gas associato a una nuova tensione geopolitica, in un quadro in cui i dati disponibili indicano costi energetici elevati. Per un gruppo food/FMCG il rischio è un nuovo elemento di pressione sui costi, ma non emerge una tendenza uniforme delle materie prime né un impatto già quantificabile sui margini.",
+  "updated_at": "2026-12-29T10:39:54.701Z",
+  "headline": "L’energia riporta il rischio costi al centro, mentre le materie prime restano divergenti",
+  "intro": "Il segnale dominante è il rialzo di petrolio e gas, associato nelle notizie a una nuova tensione geopolitica. Per un gruppo food/FMCG questo riapre un possibile canale di pressione su produzione e logistica, ma i dati non dimostrano ancora un impatto sui costi aziendali né sui prezzi al consumo.",
   "sections": [
     {
-      "title": "Il rischio energetico torna al centro, ma la trasmissione va verificata",
+      "title": "La tensione energetica riapre il rischio sui costi operativi",
       "items": [
         {
           "title": "",
-          "text": "La notizia di giornata segnala un rialzo del gas a 64,75 euro dopo l’attacco statunitense a Cuba. Il dato di mercato disponibile per il PUN è 176,19 €/MWh al 27 dicembre; la quotazione TTF riportata è 88,451 €/MWh, ma si riferisce al 20 novembre. Date e riferimenti diversi non consentono di leggere questi valori come un confronto omogeneo o di attribuire loro una variazione giornaliera comune.\n\nPer un operatore internazionale, l’energia è un possibile canale di pressione su produzione, conservazione e logistica, oltre che sui costi dei fornitori. I dati suggeriscono quindi di trattare la notizia come un segnale di rischio da monitorare, non come prova di un impatto già trasmesso ai costi o ai prezzi di vendita. L’esposizione effettiva dipenderà da contratti, mercati serviti e tempi di aggiornamento degli acquisti, informazioni non presenti nei file.",
-          "market": "Globale",
+          "text": "Le notizie del 28 dicembre segnalano petrolio in rialzo e gas in accelerazione dopo l’attacco statunitense a Cuba; i titoli riportano livelli del gas sopra 66 euro/MWh e, in un’altra rilevazione, a 64,75 euro. Il PUN Index GME è a 180,35 €/MWh il 28 dicembre, mentre il Dutch TTF è a 88,451 €/MWh ma la quotazione è datata 20 novembre. Le date e i riferimenti non sono allineati: non consentono un confronto omogeneo o una lettura puntuale del movimento giornaliero.\n\nPer un operatore internazionale, energia e carburanti possono incidere su produzione, trasporti e costi dei fornitori. Il quadro suggerisce dunque un rischio da monitorare, non un impatto già trasferito sui costi o sui prezzi di vendita. L’esposizione effettiva dipenderà da contratti, coperture, mercati serviti e tempi di aggiornamento degli acquisti, informazioni non presenti nei file.",
+          "market": "Globale; Italia (PUN)",
           "link": ""
         }
       ]
     },
     {
-      "title": "Pressioni sugli input non uniformi: servono letture per categoria",
+      "title": "Materie prime divergenti richiedono una lettura selettiva dei margini",
       "items": [
         {
           "title": "",
-          "text": "Le quotazioni disponibili mostrano andamenti divergenti rispetto ai valori di inizio anno indicati: zucchero e grano sono più alti, mentre caffè, rame e alluminio sono più bassi. Il dato sul cacao non offre un confronto temporale utile, perché il valore iniziale riportato coincide con la quotazione del 24 dicembre. Non è quindi sostenibile parlare di un rincaro generalizzato delle materie prime.\n\nPer il controllo di gestione, questa dispersione rende più utile seguire il costo per categoria e il momento in cui le quotazioni si riflettono negli acquisti, anziché applicare una lettura aggregata. Zucchero e grano meritano attenzione come possibili fonti di pressione; il calo di altre quotazioni può offrire un contesto più favorevole, ma da solo non dimostra un sollievo sui costi effettivi o sui margini. Nei dati non compaiono prezzi retail, promozioni, cambi o condizioni di approvvigionamento: non è possibile trarre conclusioni sulla domanda, sul pass-through o sull’effetto netto economico.",
-          "market": "",
+          "text": "Le quotazioni disponibili mostrano andamenti divergenti rispetto ai valori iniziali indicati: zucchero e grano sono più alti, mentre caffè, rame e alluminio sono più bassi. Per il cacao, valore e riferimento iniziale sono entrambi al 29 dicembre, quindi non è disponibile un confronto temporale utile; per il pomodoro industriale manca una quotazione. Non emerge dunque un rincaro generalizzato delle materie prime.\n\nPer il controllo di gestione, questa dispersione rende più utile seguire esposizioni e costi per categoria, invece di applicare una lettura aggregata. Zucchero e grano sono possibili fonti di pressione; il calo di altre quotazioni non dimostra da solo un sollievo sui costi effettivi o sui margini. I dati non riportano prezzi retail, promozioni, cambi o condizioni di approvvigionamento: non consentono conclusioni sulla domanda, sul pass-through o sull’effetto economico netto.",
+          "market": "Globale",
           "link": ""
         }
       ]
     }
   ],
   "watchlist": [
-    "Evoluzione delle quotazioni del gas e del PUN, mantenendo distinti i riferimenti e le date dei dati disponibili.",
+    "Evoluzione di petrolio, gas e PUN nei prossimi giorni, distinguendo date e benchmark delle quotazioni.",
     "Prezzi di acquisto di zucchero e grano e loro effettiva incidenza sui costi del gruppo."
   ]
 }
