@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T10:26:45.020Z",
-  "headline": "Il quadro dei costi resta disomogeneo: il sollievo su alcune materie prime non equivale a un calo generalizzato delle pressioni",
-  "intro": "La giornata restituisce soprattutto segnali divergenti sui costi, più che una direzione univoca per il food/FMCG. Alcune quotazioni si sono allentate rispetto all’inizio dell’anno, mentre altre sono salite; anche i dati energetici differiscono per mercato e data. Non emergono elementi sufficienti per trarre conclusioni sulla domanda o sui consumi.",
+  "updated_at": "2027-01-01T10:51:19Z",
+  "headline": "L’energia torna a essere un fattore di rischio volatile, mentre i segnali sulle materie prime restano divergenti",
+  "intro": "Il quadro della giornata è dominato dal rischio energetico: dopo una flessione del gas, le notizie più recenti segnalano un nuovo rialzo di greggio e gas associato agli incidenti nello Stretto di Hormuz. Per un gruppo food/FMCG internazionale, il punto non è ancora quantificare un impatto sui margini, ma considerare la volatilità dei costi e seguire come evolve.",
   "sections": [
     {
-      "title": "Il sollievo sui costi è selettivo, non generalizzato",
+      "title": "La volatilità energetica riporta al centro il rischio sui costi",
       "items": [
         {
           "title": "",
-          "text": "I dati di mercato mostrano andamenti divergenti nel corso dell’anno: il caffè è circa il 23% sotto il livello iniziale, mentre zucchero e grano sono rispettivamente circa il 18% e il 9% sopra; anche il rame è più alto di circa l’8%, mentre l’alluminio è più basso di circa il 12%. Per un gruppo internazionale questo mix può tradursi in effetti diversi tra categorie e componenti di costo: non è prudente leggere il calo di una materia prima come un miglioramento uniforme dei margini.\n\nSul gas, la notizia segnala un prezzo in calo del 4% a 64 €/MWh, ma il quadro di mercato va letto con cautela: il PUN italiano è a 190,18 €/MWh al 30 dicembre e il future TTF disponibile è a 88,451 €/MWh al 20 novembre. Sono indicatori distinti e riferiti a date diverse; non sono direttamente confrontabili né dimostrano da soli una tendenza energetica comune. L’implicazione manageriale è verificare l’esposizione effettiva per paese, contratto e periodo di acquisto prima di aggiornare le attese sui costi.",
+          "text": "Le notizie descrivono un cambio di tono nel giro di pochi giorni: il gas era stato segnalato in calo del 4% a 64 euro/MWh, mentre il 31 dicembre greggio e gas risultavano in rialzo dopo incidenti a Hormuz. È un segnale di instabilità, non una misura sufficiente per stimare la direzione o l’entità dei costi futuri.\n\nI dati di mercato aggiungono contesto ma richiedono cautela: il PUN è a 168,21 €/MWh al 31 dicembre, mentre l’ultima quotazione del TTF disponibile è 88,451 €/MWh al 20 novembre, quindi non è contemporanea agli altri indicatori. Per un operatore FMCG, l’energia può incidere su produzione e logistica; il quadro suggerisce di evitare assunzioni di stabilità nei piani di breve periodo, senza dedurre dai dati un trasferimento automatico sui prezzi o sui margini.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "I segnali finanziari e industriali non chiariscono la domanda",
+      "title": "Materie prime e assetti competitivi non mostrano una direzione unica",
       "items": [
         {
           "title": "",
-          "text": "Le borse asiatiche tengono dopo i verbali della Fed e i listini cinesi sono indicati in rialzo: è un segnale di tono dei mercati finanziari, non una misura della domanda di prodotti FMCG né della capacità di trasferire prezzi al retail. Analogamente, l’accordo per rilevare una quota di maggioranza di Rispo Frozen Food documenta un’operazione nel comparto dei surgelati, ma un singolo caso non basta a stabilire una tendenza di consolidamento.\n\nIl quadro suggerisce quindi di mantenere separate le valutazioni su materie prime, energia e domanda: i dati disponibili aiutano a identificare pressioni di costo potenzialmente diverse per categoria, ma non includono evidenze su volumi, promozioni o prezzi al consumo. Per le decisioni di pricing e margine, sarà importante affiancare questi segnali ai dati interni di acquisto, mix e sell-out.",
+          "text": "Le quotazioni disponibili al 31 dicembre sono miste: zucchero e grano sono sopra i rispettivi valori del 2 gennaio, caffè e alluminio sotto; il cacao è indicato allo stesso valore del suo riferimento, che però risale anch’esso al 31 dicembre. Non emerge quindi una pressione uniforme sulle materie prime e i confronti non consentono di ricostruire da soli l’impatto sui costi di acquisto, che dipende anche dalle esposizioni e dai tempi di approvvigionamento del gruppo.\n\nSul fronte competitivo, l’accordo per una quota di maggioranza di Rispo Frozen Food segnala un movimento proprietario nel comparto dei surgelati, ma le informazioni disponibili non ne chiariscono condizioni o conseguenze operative. Per il management, è un elemento da seguire nel monitoraggio del settore, non una base per anticipare cambiamenti di mercato o di domanda.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Verificare l’evoluzione di gas e prezzi elettrici per mercato e periodo contrattuale: i livelli disponibili sono riferiti a indicatori e date diversi.",
-    "Monitorare la trasmissione delle variazioni di caffè, zucchero e grano ai costi effettivi di acquisto e ai margini delle categorie esposte."
+    "Evoluzione delle tensioni a Hormuz e delle quotazioni energetiche, distinguendo i dati aggiornati da quelli non contemporanei.",
+    "Prossimi aggiornamenti sulle quotazioni di materie prime e sviluppi dell’accordo relativo a Rispo Frozen Food."
   ]
 }
