@@ -1,36 +1,6 @@
 {
-  "updated_at": "2027-01-01T10:51:02.309233+00:00",
+  "updated_at": "2027-01-02T10:03:18.497068+00:00",
   "items": [
-    {
-      "title": "Accordo Bluegem-Simest per rilevare una quota di maggioranza di Rispo Frozen Food - Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczctNUhrdVhGaWdCSzlTRDBQa2k0U3QxQTRqNXBWd1Jwak16SG1lbk4zdVJLMGd2QUI0bG91bnJmcWVFdU5kVXAta2U2MzBuOE9wdDFEYk8yZlQ3WU5BbW5FdkZOOF85UllQQjRPemwxYUVTZEI4WVBXUVpTQlRtTFR4UV9ESTZpU2xqVi05X2h2blRXTTdCeVdMRXFnM25mNTZLcEJuSWR0WXNy?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 20:31:26 GMT",
-      "category": "food_fmcg",
-      "market": "Globale",
-      "branch": "",
-      "source": "Il Sole 24 ORE",
-      "source_domain": "ilsole24ore.com",
-      "source_type": "stampa_economica",
-      "source_reliability": 5,
-      "source_anticipation": 3,
-      "relevance": "media",
-      "relevance_score": 5
-    },
-    {
-      "title": "Il gas in calo (-4%) a 64 euro al Megawattora - ANSA",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQmhzQmtxQnR3T1NwWVhWWUhrUDBZZVVoYnJXYnVhZXRSUnFDamJWRFY3RkJFMGZJS1AwRVVic0swWktsSVI4MFFHZlN5a19ZbmhpU2FaeF8tRDlCRkNjRWNDTnZXcFkxSWZ0dG14RFowNXl6YjkyOXpsNEtFRkdEd3V4bG5XTFUxWlk4ejdsZ2t3cFBDV1VTUDFXcTBPaUsxTmRQNEdTaC05ZS1mX28xNTE2ZVN3ZXdUZ0ZCM0RYTU1Ic0RXX1dyWi1fNTJUblktYnfSAdcBQVVfeXFMUGIxLXllUm5DWjBjUk12X2xmRnZyUjhUSW5FVUxSS2cxUXpwZGJJc2Z4YXVVblBNNnQ5WlhJSkVEOUhWSkJwT1lwT2wzM19OOVNSUGc3SGlDUkM0SjhwUTB2ZGZnSjJlUWFRLVN5ZjRlanU3N1FMcl9kMHBQMktWQ1o3VDVCTEVsLUtTN0VxWXZHUWV3cUpGNUhNekZYZ0w0MGVUQTRvX1FJalBDOFg5enNQZ3YxdTBpaXFyZjVVYzNrU3RNV1dFdl91Z1dCcjl2T0NPRmltSm8?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 17:34:00 GMT",
-      "category": "energia_logistica",
-      "market": "Globale",
-      "branch": "",
-      "source": "ANSA",
-      "source_domain": "ansa.it",
-      "source_type": "agenzia_stampa",
-      "source_reliability": 4,
-      "source_anticipation": null,
-      "relevance": "media",
-      "relevance_score": 5
-    },
     {
       "title": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz - ANSA",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdkZyYTgzYktPVkpVNFBPdzE1a0hBclh0UHBKZ1FITEozTjA0LWFPM21sU1NJRkZQakVuNHZPMXlJaTVfczJvWVdmMFBxQnFXbllQZDhOM0tBRFpLdjdtdWVSVVR6RVdDb1RCdUtDQ0ZmT0FKbUlaWndRV1hKQllfNjFrRnFGdzVWalZEcGdsWUJLR2xwTXNCY3NMQkNvek9ub0QxVU0wRWR0MHkxbnljSUdoX01TTVFDLUd0eVg5dU1fX0E2M1h0ZW5TQlpqbUUxMFlOUThNTUdlZFRZOTFyZkZkSUp4WFE1bkpMQUJIVmJCckZtWUHSAfsBQVVfeXFMTnRhUEN4cXVYZFpjLXFubWFjZGVCOFhzc3RIb3kzeFpTRERsOFZjV01SOTVJWnZJN2NFdTk5alNuOHV6cllQZ2s1ckJNVHl2QnlpTDFzaGt4cks3S3FoYm54MGcxdGQyUEloaVljT0prNU8xN2ptMVBoNkZxRVR5TFZreUkyU1FQbXlhR0Q2cU4zOU12bkNpUnloaEFxeENEb1ZkZHdSWGV3MGxvTDlqY0JKeDR4bG1sTmh0eGM2a3ZBSWFjVG02UjVOWlI0WjdhTUFSWUwzT3lpSDgxWjNxTjMzOC13TFNwaWxPeEVONS1oeTQ4c3hNa3lrRnc?oc=5",
@@ -58,6 +28,21 @@
       "source_type": "agenzia_stampa",
       "source_reliability": 4,
       "source_anticipation": null,
+      "relevance": "media",
+      "relevance_score": 4
+    },
+    {
+      "title": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti - Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDZjbUVLMnprR3RkcXR2VWVoRTZSNEE2dHZWZTBtMUhMS2ZKbXBvYXdtUW9yZ3FXUXJkeHpGc1E0ci0wc3kyV1ZDZlR0bkJ5YXB6MmZpbG4tTDFhdjYySnNpdW1YeTU3SnlXUFBjWlh0WWZjZ3ZuTUdrbDVkWHZTLTZFRGYybG5iMlBxOXVEdjh0eGlCNFNyQU9vYm5wQVpUajM3dTVJQS1Jdw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 07:03:11 GMT",
+      "category": "vertici_societari",
+      "market": "Globale",
+      "branch": "",
+      "source": "Il Sole 24 ORE",
+      "source_domain": "ilsole24ore.com",
+      "source_type": "stampa_economica",
+      "source_reliability": 5,
+      "source_anticipation": 3,
       "relevance": "media",
       "relevance_score": 4
     }

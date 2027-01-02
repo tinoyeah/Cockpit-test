@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T10:51:19Z",
-  "headline": "L’energia torna a essere un fattore di rischio volatile, mentre i segnali sulle materie prime restano divergenti",
-  "intro": "Il quadro della giornata è dominato dal rischio energetico: dopo una flessione del gas, le notizie più recenti segnalano un nuovo rialzo di greggio e gas associato agli incidenti nello Stretto di Hormuz. Per un gruppo food/FMCG internazionale, il punto non è ancora quantificare un impatto sui margini, ma considerare la volatilità dei costi e seguire come evolve.",
+  "updated_at": "2027-01-02T10:03:32.480Z",
+  "headline": "L’energia torna al centro del rischio: attenzione ai costi, senza leggere un’inflazione generalizzata delle materie prime",
+  "intro": "La notizia più rilevante per un gruppo food/FMCG è la nuova pressione su greggio e gas legata agli incidenti di Hormuz. Il quadro dei prezzi disponibili è però disomogeneo e con date non allineate: segnala esposizioni da monitorare, non una conclusione certa su un rincaro uniforme dei costi o sulla domanda.",
   "sections": [
     {
-      "title": "La volatilità energetica riporta al centro il rischio sui costi",
+      "title": "L’energia riapre un rischio operativo e di margine",
       "items": [
         {
           "title": "",
-          "text": "Le notizie descrivono un cambio di tono nel giro di pochi giorni: il gas era stato segnalato in calo del 4% a 64 euro/MWh, mentre il 31 dicembre greggio e gas risultavano in rialzo dopo incidenti a Hormuz. È un segnale di instabilità, non una misura sufficiente per stimare la direzione o l’entità dei costi futuri.\n\nI dati di mercato aggiungono contesto ma richiedono cautela: il PUN è a 168,21 €/MWh al 31 dicembre, mentre l’ultima quotazione del TTF disponibile è 88,451 €/MWh al 20 novembre, quindi non è contemporanea agli altri indicatori. Per un operatore FMCG, l’energia può incidere su produzione e logistica; il quadro suggerisce di evitare assunzioni di stabilità nei piani di breve periodo, senza dedurre dai dati un trasferimento automatico sui prezzi o sui margini.",
+          "text": "Il fatto riportato è la prosecuzione del balzo di greggio e gas dopo gli incidenti di Hormuz. Per un gruppo internazionale che produce, confeziona e distribuisce alimenti, una maggiore tensione energetica potrebbe riflettersi sui costi industriali e logistici; i dati forniti, tuttavia, non quantificano l’impatto né dimostrano che questi costi siano già stati trasferiti ai prezzi o ai consumatori.\n\nIl PUN è pari a 148,03 €/MWh al 1° gennaio 2027, mentre la quotazione del TTF disponibile risale al 20 novembre 2026. Sono riferimenti da leggere con le rispettive date, non una serie omogenea che permetta di misurare il movimento recente. Managerialmente, il segnale giustifica attenzione a coperture, contratti e intensità energetica, evitando di incorporare automaticamente un aumento generalizzato nei piani di margine.",
           "market": "",
           "link": ""
         }
       ]
     },
     {
-      "title": "Materie prime e assetti competitivi non mostrano una direzione unica",
+      "title": "Materie prime: segnali divergenti, non una pressione uniforme",
       "items": [
         {
           "title": "",
-          "text": "Le quotazioni disponibili al 31 dicembre sono miste: zucchero e grano sono sopra i rispettivi valori del 2 gennaio, caffè e alluminio sotto; il cacao è indicato allo stesso valore del suo riferimento, che però risale anch’esso al 31 dicembre. Non emerge quindi una pressione uniforme sulle materie prime e i confronti non consentono di ricostruire da soli l’impatto sui costi di acquisto, che dipende anche dalle esposizioni e dai tempi di approvvigionamento del gruppo.\n\nSul fronte competitivo, l’accordo per una quota di maggioranza di Rispo Frozen Food segnala un movimento proprietario nel comparto dei surgelati, ma le informazioni disponibili non ne chiariscono condizioni o conseguenze operative. Per il management, è un elemento da seguire nel monitoraggio del settore, non una base per anticipare cambiamenti di mercato o di domanda.",
+          "text": "Le quotazioni disponibili al 31 dicembre mostrano differenze tra input: zucchero, grano e rame sono sopra i rispettivi riferimenti del 5 gennaio 2026, mentre caffè e alluminio sono sotto; per il cacao il valore di confronto riportato coincide con la data corrente e non consente di ricostruire una variazione. La fotografia suggerisce quindi pressioni selettive, con possibili effetti diversi per categorie, imballaggi e processi, non un rincaro trasversale dimostrato.\n\nNon emergono dai file elementi sufficienti per concludere come reagiranno domanda, promozioni o private label, né per collegare le quotazioni delle materie prime alla dinamica energetica. La priorità manageriale è distinguere l’esposizione effettiva per prodotto e mercato dalla volatilità dei benchmark, e aggiornare il quadro quando saranno disponibili prezzi energetici più recenti e comparabili.",
           "market": "",
           "link": ""
         }
@@ -27,7 +27,7 @@
     }
   ],
   "watchlist": [
-    "Evoluzione delle tensioni a Hormuz e delle quotazioni energetiche, distinguendo i dati aggiornati da quelli non contemporanei.",
-    "Prossimi aggiornamenti sulle quotazioni di materie prime e sviluppi dell’accordo relativo a Rispo Frozen Food."
+    "Evoluzione di greggio e gas dopo gli incidenti di Hormuz e aggiornamento di quotazioni energetiche comparabili.",
+    "Impatto delle quotazioni di zucchero, grano e rame sui costi delle categorie e degli input effettivamente acquistati."
   ]
 }
